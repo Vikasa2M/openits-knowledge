@@ -29,6 +29,19 @@ Many state transportation departments already run their own fiber networks along
 
 Vikasa's view: a state with fiber and hubs along its highways already owns the hard part. The hubs are natural places to run small amounts of computing. What is missing is a shared data layer that runs on that network and at those hubs, under the state's control.
 
+## Deployable on commercially available hardware
+
+Sovereignty only works if a state can run the software on equipment it can buy, from more than one supplier, without a special box tied to one vendor. Roadway computing is already moving that way.
+
+- **Traffic controllers already run an open operating system.** The Advanced Transportation Controller standard, an industry standard for traffic signal and roadside controllers, defines an "open architecture hardware and software platform" built on a Linux operating system ([Institute of Transportation Engineers, Advanced Transportation Controller standards](https://www.ite.org/technical-resources/standards/atc-controller/)).
+- **Federal roadside software runs in standard containers.** FHWA's open-source CARMA Streets software is "an edge-computing unit" for intersections ([FHWA-HRT-21-107](https://www.fhwa.dot.gov/publications/research/operations/21107/21107.pdf)), and it uses Docker containers as its "primary deployment mechanism" ([CARMA Streets on GitHub](https://github.com/usdot-fhwa-stol/carma-streets)). Containers package software so it can run on many kinds of commercial computers.
+- **Phones and vehicles are already sensors.** FHWA notes that "with the proliferation of smartphones," agencies can use vehicle probe, navigation app and connected car data to improve operations ([FHWA Innovator, Crowdsourced Data for Improved Operations and Safety](https://www.fhwa.dot.gov/innovation/innovator/issue96/page_02.html)).
+- **Federal buying law prefers commercial products.** Federal agencies must, "to the maximum extent practicable," state requirements so that commercial products can meet them and buy commercial products where they fit ([41 U.S.C. 3307](https://uscode.house.gov/us/usc/t41/s3307/)). States are not bound by this law, but it is the same principle.
+
+Vikasa's view: the deployable stack has four commercially available layers. The network carries the data: routers and switches, many of which can host small applications. Roadside and vehicle computers run an open operating system. Phones and connected vehicles act as sensors. Computers with AI accelerators handle heavier processing at hubs or centers. Vikasa's open-source collector is built to run on "a small Linux host inside the cabinet" ([vikasa-collector on GitHub](https://github.com/Vikasa2M/vikasa-collector)), not on special hardware. A state can choose its suppliers at each layer and change them later, because the data model stays the same.
+
+Naming a type of hardware here does not mean any vendor endorses or partners with Vikasa.
+
 ## Keeping the data on the state's network
 
 When roadway data stays on the agency's own network, the agency decides what leaves it. That matters for security, for privacy and for cost.
@@ -65,13 +78,15 @@ These are Vikasa's suggestions, not legal advice.
 2. Require that data be exportable in an open, documented format at any time, at no extra cost.
 3. Say where the data lives. Make the agency's network the default, and require the agency's approval for anything that leaves it.
 4. Record data-sharing agreements in the regional ITS architecture, as the federal rule already expects.
-5. Use the state's fiber and hubs for the shared data layer, not just to carry device traffic back to the traffic management center.
+5. Specify hardware by function and performance, not by brand, so more than one supplier can compete.
+6. Use the state's fiber and hubs for the shared data layer, not just to carry device traffic back to the traffic management center.
 
 ## What sovereignty does not solve
 
 - **A private network is not automatically secure.** It still needs the controls FHWA's security guide describes.
 - **Owning a network takes people.** Utah's statewide fiber team was four full-time employees and seven contracted staff ([FHWA case study on Utah](https://highways.dot.gov/media/195106)). Not every state has that capacity, and many local agencies do not have their own fiber. Fiber that is planned or under construction is not yet a working network.
 - **Sovereignty is not isolation.** Data that never leaves the state cannot help a traveler crossing a state line. The point is that the state decides what to share.
+- **Commercially available does not mean plug and play.** Each device still has to be configured, secured and maintained, and not every commercial device can host outside software.
 - **Cloud services are not ruled out.** A state can use outside computing and still be sovereign, if the contract keeps ownership, access and exit in the state's hands.
 
 ## Related pages

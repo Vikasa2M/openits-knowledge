@@ -9,14 +9,18 @@ Outside sources cited in the FHWA research files, Vikasa briefings and Vikasa bl
 - Wikipedia links are glossary background only. Do not cite them as evidence.
 - Each entry lists the library files that cite it and, where available, the passage that cites it.
 
-Links checked 2026-12-18. Of 215 sources, 209 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
+Links checked 2026-12-18. Of 220 sources, 214 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
 
-## Federal government (45)
+## Federal government (49)
 
 - **23 CFR 940.9, Regional ITS architecture**  
   Link: https://www.ecfr.gov/current/title-23/chapter-I/subchapter-K/part-940/section-940.9  
   Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
   Cited for: Regional ITS architectures must list agreements required for operations, information exchanges and supporting standards.
+- **41 U.S.C. 3307: Preference for commercial products and commercial services**  
+  Link: https://uscode.house.gov/us/usc/t41/s3307/  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Federal agencies must, to the maximum extent practicable, buy commercial products that meet their needs.
 - **Balke, K., Sunkari, S., Florence, D., Tantillo, M., & Lawrence, C. (2023, April). Traffic Signal Program Handbook. U.S. Department of Transportation Federal Highway Administration**  
   Link: https://ops.fhwa.dot.gov/publications/fhwahop23041/fhwahop23041.pdf  
   Cited in: [Tech Memo 3: Use Cases (V2)](../fhwa/tech-memo-3-use-cases.md)  
@@ -42,6 +46,14 @@ Links checked 2026-12-18. Of 215 sources, 209 have working links. That includes 
   Link: https://www.federalregister.gov/documents/full_text/html/2021/12/03/2021-26231.html  
   Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
   Cited for: States receiving federal highway funds must name a broadband utility coordinator and coordinate fiber installation with transportation plans.
+- **Federal Highway Administration (2022). FHWA-HRT-21-107: High-Level Framework of CARMA Proof-of-Concept TSMO Use Case Testing for CARMA Streets**  
+  Link: https://www.fhwa.dot.gov/publications/research/operations/21107/21107.pdf  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: CARMA Streets is an edge-computing unit for roadside infrastructure.
+- **Federal Highway Administration (2023). Crowdsourced Data for Improved Operations and Safety, Innovator**  
+  Link: https://www.fhwa.dot.gov/innovation/innovator/issue96/page_02.html  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: With the proliferation of smartphones, agencies can use probe, navigation app and connected car data.
 - **Federal Highway Administration. (2017). Capability Maturity Concepts for TSMO, FHWA-HOP-19-011. U.S. Department of Transportation**  
   Link: https://ops.fhwa.dot.gov/publications/fhwahop19011/ch1.htm  
   Cited in: [Tech Memo 5: Data Governance](../fhwa/tech-memo-5-data-governance.md)  
@@ -64,6 +76,10 @@ Links checked 2026-12-18. Of 215 sources, 209 have working links. That includes 
   Link: https://ops.fhwa.dot.gov/arterial_mgmt/  
   Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
   Cited for: The United States has more than 330,000 traffic signals . Each one needs about 60 hours of maintenance a year , and a single traffic management system upgrade can run $5 million . Add it up, and by our estimate states spend hundreds of millions to billions of dollars a year maintaining, replacing…
+- **Federal Highway Administration. CARMA Streets (GitHub)**  
+  Link: https://github.com/usdot-fhwa-stol/carma-streets  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Docker containers are the primary deployment mechanism for CARMA Streets.
 - **Federal Highway Administration. Data Governance Plan, Volume 1. Washington, DC: FHWA, 2017**  
   Link: https://www.fhwa.dot.gov/datagov/dgpvolume%201.pdf  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
@@ -336,7 +352,7 @@ Links checked 2026-12-18. Of 215 sources, 209 have working links. That includes 
   Cited in: [Tech Memo 3: Use Cases (V2)](../fhwa/tech-memo-3-use-cases.md)  
   Note: Cited without a link in the original; link added.
 
-## Industry associations, standards bodies and news (44)
+## Industry associations, standards bodies and news (45)
 
 - **(Day 1) General Debate - General Assembly: Plenary meeting, 81st session — UN Transcripts**  
   Link: https://transcripts.un.org/en/asset/k17/k17s3dutob  
@@ -433,6 +449,10 @@ Links checked 2026-12-18. Of 215 sources, 209 have working links. That includes 
   Link: https://govciomedia.com/dots-vision-for-ai-powered-digital-corridors-for-interstate-travel  
   Cited in: [Tech Memos 4 and 7: Stakeholder Outreach (V2)](../fhwa/tech-memos-4-and-7-stakeholder-outreach.md)  
   Cited for: …5.4 Open-Source Advocacy as Outreach 11(#open-source-advocacy-as-outreach)(#open-source-advocacy-as-outreach) 6 Recommendations and Last Outreach “Ask” 12(#recommendations-and-last-outreach-ask)(#recommendations-and-last-outreach-ask) 7 Conclusions 13(#conclusions)(#conclusions) # Executive…
+- **Institute of Transportation Engineers. Advanced Transportation Controller (ATC) Standards**  
+  Link: https://www.ite.org/technical-resources/standards/atc-controller/  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: The controller standard defines an open architecture hardware and software platform built on a Linux operating system.
 - **Intelligent Transportation Society of America and Cambridge Consultants. Digital Infrastructure Strategy Report: Shaping the Future of Transportation in the United States. Washington, DC: ITS America, 2023**  
   Link: https://itsa.org/wp-content/uploads/2023/09/ITS-America-Digital-Infrastructure-Strategy-Report.pdf  
   Cited in: [Tech Memo 1](../fhwa/tech-memo-1.md), [Tech Memo 2 Addendum: Edge Data Architecture (v6)](../fhwa/tech-memo-2-addendum-edge-data-architecture.md), [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
