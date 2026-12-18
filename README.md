@@ -77,6 +77,7 @@ The tech memos and Vikasa blog posts cite more than 200 outside sources, from FH
 | [Vikasa Business Case](vikasa/business-case.md) | - | 2026-06-27 | AI-written business case for Vikasa, drawn from the research corpus. |
 | [Vikasa Executive Brief](vikasa/executive-brief.md) | - | - | Short executive brief: open, API-first transportation data fabric. |
 | [Why Open Source Matters for Roadway Data](vikasa/why-open-source.md) | - | 2026-12-18 | Vikasa's position on open source, with federal policy, the Apache 2.0 license and its history, and common questions. Draft for review. |
+| [Data Sovereignty: Keeping Roadway Data in State Hands](vikasa/data-sovereignty.md) | - | 2026-12-18 | Vikasa's position on states owning their roadway data and keeping it on their own fiber networks, with federal precedent and state examples. Draft for review. |
 
 ### Vikasa blog posts
 

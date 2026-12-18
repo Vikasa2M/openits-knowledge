@@ -14,6 +14,7 @@ Let the question decide where to start. Most answers will use more than one sour
 - Why it matters and what the evidence shows: agency workshops, vendor findings, use cases, governance, maturity. Start with the FHWA research files in this library.
 - Vikasa itself: who Vikasa is, the Open Roads workshops, news and point of view. Start with the Vikasa blog posts in vikasa/blog, then vikasa.io for anything newer.
 - Why open source, licensing or Apache 2.0: start with vikasa/why-open-source.md, then the federal sources it cites. Say that the page is Vikasa's position, not FHWA research.
+- Data sovereignty, state ownership of data, state fiber networks or the SHARE IT Act: start with vikasa/data-sovereignty.md, then the federal sources it cites. Say that the page is Vikasa's position, and that the SHARE IT Act applies to federal agencies, not states.
 - Comparisons with other standards, such as NTCIP: use GitHub for what OpenITS defines, the library for what practitioners said, and the other standard's official sources for what it defines. Never describe another standard only from Vikasa material.
 - When a question needs more depth than the research files give: go to the outside sources the research cites, listed in references/REFERENCES.md. Prefer federal and national research sources. Treat vendor pages as examples of practice, and Wikipedia as glossary background only.
 - Anything not covered above: use the open web, and say plainly that the answer is not from Vikasa or FHWA research material or the sources it cites.

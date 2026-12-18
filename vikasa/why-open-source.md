@@ -33,9 +33,9 @@ Federal policy has moved steadily toward open and reusable code.
 - **2016, Federal Source Code Policy.** The White House budget office told agencies to make new custom-built code reusable across government and to release at least 20 percent of it as open source in a three-year pilot. It also told agencies to weigh open source and proprietary software "equally and on a level playing field" ([OMB Memorandum M-16-21](https://whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2016/m_16_21.pdf)).
 - **2022, Defense Department.** The Defense Department called open source "the bedrock of the software-defined world." It set an "Adopt, Buy, Create" order that prefers existing government or open-source solutions before proprietary ones. It said software for systems other than national security systems should be "open-by-default," and it named Apache 2.0 as one of the licenses acceptable for its use ([Defense Department memo, January 2022](https://dodcio.defense.gov/Portals/0/Documents/Library/SoftwareDev-OpenSource.pdf)).
 - **2023, cybersecurity agency.** The Cybersecurity and Infrastructure Security Agency published a roadmap for securing open-source software used by the federal government and critical infrastructure ([CISA Open Source Software Security Roadmap](https://www.cisa.gov/resources-tools/resources/cisa-open-source-software-security-roadmap)).
-- **2024, SHARE IT Act.** Congress made code sharing law. Agencies must own their custom-developed code and keep it in a repository other agencies can reach. That includes documentation, "data models, schemas, metadata, architecture designs," and build files. Agencies that contract for custom software must secure rights for government-wide use, sharing and modification ([Public Law 118-187](https://www.congress.gov/118/plaws/publ187/PLAW-118publ187.pdf)).
+- **2024, SHARE IT Act.** Congress made code sharing law. Federal agencies must own their custom-developed code and keep it in a repository that federal employees can reach. That includes documentation, "data models, schemas, metadata, architecture designs," and build files. Agencies that contract for custom software must secure rights for government-wide use, sharing and modification. The repository can be private: the law requires sharing across government, not public release, and only descriptive metadata must be public ([Public Law 118-187](https://www.congress.gov/118/plaws/publ187/PLAW-118publ187.pdf)).
 
-Data models and schemas are named in the law. That matters for transportation, where the data model is the asset everyone has to agree on.
+Data models and schemas are named in the law. That matters for transportation, where the data model is the asset everyone has to agree on. The law covers federal agencies, not state transportation departments, but it is a useful model for state contracts. See [Data Sovereignty: Keeping Roadway Data in State Hands](data-sovereignty.md).
 
 ## Transportation already does this
 
@@ -96,3 +96,7 @@ Open source makes shared infrastructure possible. It does not, by itself:
 - replace procurement language that requires open formats.
 
 Those take policy, budget and contracts. Vikasa's [Open Roads workshops](https://vikasa.io) and the FHWA research in this library cover much of that work.
+
+## Related pages
+
+- [Data Sovereignty: Keeping Roadway Data in State Hands](data-sovereignty.md)

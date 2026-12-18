@@ -9,10 +9,14 @@ Outside sources cited in the FHWA research files, Vikasa briefings and Vikasa bl
 - Wikipedia links are glossary background only. Do not cite them as evidence.
 - Each entry lists the library files that cite it and, where available, the passage that cites it.
 
-Links checked 2026-12-18. Of 203 sources, 197 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
+Links checked 2026-12-18. Of 215 sources, 209 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
 
-## Federal government (40)
+## Federal government (45)
 
+- **23 CFR 940.9, Regional ITS architecture**  
+  Link: https://www.ecfr.gov/current/title-23/chapter-I/subchapter-K/part-940/section-940.9  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Regional ITS architectures must list agreements required for operations, information exchanges and supporting standards.
 - **Balke, K., Sunkari, S., Florence, D., Tantillo, M., & Lawrence, C. (2023, April). Traffic Signal Program Handbook. U.S. Department of Transportation Federal Highway Administration**  
   Link: https://ops.fhwa.dot.gov/publications/fhwahop23041/fhwahop23041.pdf  
   Cited in: [Tech Memo 3: Use Cases (V2)](../fhwa/tech-memo-3-use-cases.md)  
@@ -34,6 +38,10 @@ Links checked 2026-12-18. Of 203 sources, 197 have working links. That includes 
 - **Department of Defense Chief Information Officer. Software Development and Open Source Software (memorandum, January 24, 2022)**  
   Link: https://dodcio.defense.gov/Portals/0/Documents/Library/SoftwareDev-OpenSource.pdf  
   Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+- **Federal Highway Administration (2021). Final rule: Broadband Infrastructure Deployment, 23 CFR 645 Subpart C**  
+  Link: https://www.federalregister.gov/documents/full_text/html/2021/12/03/2021-26231.html  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: States receiving federal highway funds must name a broadband utility coordinator and coordinate fiber installation with transportation plans.
 - **Federal Highway Administration. (2017). Capability Maturity Concepts for TSMO, FHWA-HOP-19-011. U.S. Department of Transportation**  
   Link: https://ops.fhwa.dot.gov/publications/fhwahop19011/ch1.htm  
   Cited in: [Tech Memo 5: Data Governance](../fhwa/tech-memo-5-data-governance.md)  
@@ -68,6 +76,18 @@ Links checked 2026-12-18. Of 203 sources, 197 have working links. That includes 
   Link: https://ops.fhwa.dot.gov/publications/fhwahop18084/fhwahop18084.pdf  
   Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
   Cited for: Transportation has seen this before. In 2019, FHWA guidance warned agencies to "be wary of late-game change-ups to the scope of work and/or acceptable use terms" and asked whether private companies should monetize publicly funded data "by repackaging it or including it in their applications"
+- **Federal Highway Administration. Guidance on Longitudinal Telecommunications Installations on Limited Access Highway Right-of-Way**  
+  Link: https://www.fhwa.dot.gov/utilities/001222.cfm  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Shared Resource agreements are a cost-effective way for state DOTs to obtain telecommunications infrastructure for ITS.
+- **Federal Highway Administration. Transportation Management Center Information Technology Security, Chapter 7: Guidelines for Controlling Network Connectivity**  
+  Link: https://ops.fhwa.dot.gov/Publications/fhwahop19059/chap7.htm  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Agencies should isolate critical infrastructure devices and separate at-risk systems from core systems.
+- **Federal Highway Administration. UDOT Takes Active Role in Facilitating Broadband Deployment**  
+  Link: https://highways.dot.gov/media/195106  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Utah's fiber network spans more than 3,252 miles, about 37 percent department-owned and 63 percent resource-shared.
 - **Federal Highway Administration. “Chapter 4. Data Governance Framework.” In Data Business Plan for Transportation Operations (FHWA-HOP-17-018). Washington, DC: FHWA, 2017**  
   Link: https://ops.fhwa.dot.gov/publications/fhwahop17018/ch4.htm  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
@@ -109,7 +129,7 @@ Links checked 2026-12-18. Of 203 sources, 197 have working links. That includes 
   Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
 - **Source code Harmonization And Reuse in Information Technology Act (SHARE IT Act), Public Law 118-187 (December 23, 2024)**  
   Link: https://www.congress.gov/118/plaws/publ187/PLAW-118publ187.pdf  
-  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md), [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)
 - **U.S. Department of Transportation 2014. "Office of the Secretary of Transportation Adjudicated Privacy Impact Assessment"**  
   Link: https://www.transportation.gov/sites/dot.gov/files/docs/OSADP__FHWA_PIA_Adjudicated_082514.pdf  
   Cited in: [Tech Memo 1](../fhwa/tech-memo-1.md), [Tech Memo 2: Data Architecture (V2)](../fhwa/tech-memo-2-data-architecture.md)  
@@ -154,7 +174,7 @@ Links checked 2026-12-18. Of 203 sources, 197 have working links. That includes 
   Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
 - **USDOT Office of the Assistant Secretary for Research and Technology. Transportation Management Systems Data Translation Tool; Request for Information. Federal Register 91 FR 83406 (December 17, 2026)**  
   Link: https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25729.htm  
-  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md), [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)
 - **USDOT. Automated Vehicles Activities**  
   Link: https://www.transportation.gov/AV  
   Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  
@@ -167,6 +187,33 @@ Links checked 2026-12-18. Of 203 sources, 197 have working links. That includes 
   Link: https://ops.fhwa.dot.gov/tsmo/#q4  
   Cited in: [Use Case List (V3)](../fhwa/use-case-list.md)  
   Cited for: Data Collection, Security, Privacy - Asset Management - - USE CASE RESOURCES 1 ITS America Use Case Library: 2 FHWA TSMO Strategies and Solutions: 3 DriveOhio Event Streaming Platform Use Cases 4 NCHRP 419: Implementing Data Governance at Transportation Agencies 5 NCHRP Research Report 956:…
+
+## State and local government (6)
+
+- **Arizona Department of Transportation (2025). A big step forward for broadband internet access in Greater Arizona**  
+  Link: https://azdot.gov/adot-blog/big-step-forward-broadband-internet-access-greater-arizona  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Arizona DOT has installed fiber-optic conduit along I-17 and I-19 and is installing it along I-40.
+- **Georgia Department of Transportation (2025). Freight and Logistics Implementation Plan**  
+  Link: https://www.dot.ga.gov/InvestSmart/Freight/GeorgiaFreight/HB617_2025_FLIP.pdf  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Georgia DOT expected interstate broadband Phases 1 and 2 to be complete in 2026.
+- **Georgia Department of Transportation (2025). Interstate ITS and Connected Vehicle Implementation Projects, Phases 1–3: Broadband Fact Sheet**  
+  Link: https://www.dot.ga.gov/systems/ProjectDocuments/0019550&0019551/Broadband%20Fact%20Sheet.pdf  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Georgia's federally funded interstate program will expand 651 miles of network infrastructure, starting with fiber along I-75.
+- **Georgia Department of Transportation. Connected Vehicle Roadmap 2.0**  
+  Link: https://www.dot.ga.gov/systems/ProjectDocuments/Programs/ConnectedVehicles/GDOT_CVRoadmap_Roadmap_2.0_v1.3.pdf  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Edge systems can process data locally and forward only the most relevant data, reducing cloud processing costs.
+- **Texas Department of Transportation. Texas Freight Network Technology and Operations Plan: Fiber Optic Cable System Statewide Expansion**  
+  Link: https://ftp.dot.state.tx.us/pub/txdot/tpp/freight-planning/fntop/strategies/fiber-optic-cable-system-statewide-expansion.pdf  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: TxDOT plans a communications network along state-owned routes and fiber sharing across agencies.
+- **Wisconsin Department of Transportation. I-90/94 Fiber Backbone Network and Spurs Build-out (Phase II)**  
+  Link: https://rosap.ntl.bts.gov/view/dot/4086/dot_4086_DS1.pdf  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Wisconsin's I-94 fiber backbone has thirteen major connection points that serve as regional hubs for field equipment.
 
 ## National research (TRB, NCHRP, National Academies) (9)
 
@@ -289,7 +336,7 @@ Links checked 2026-12-18. Of 203 sources, 197 have working links. That includes 
   Cited in: [Tech Memo 3: Use Cases (V2)](../fhwa/tech-memo-3-use-cases.md)  
   Note: Cited without a link in the original; link added.
 
-## Industry associations, standards bodies and news (43)
+## Industry associations, standards bodies and news (44)
 
 - **(Day 1) General Debate - General Assembly: Plenary meeting, 81st session — UN Transcripts**  
   Link: https://transcripts.un.org/en/asset/k17/k17s3dutob  
@@ -315,6 +362,10 @@ Links checked 2026-12-18. Of 203 sources, 197 have working links. That includes 
   Link: https://thehackernews.com/2026/09/ai-agents-are-rewriting-rules-of.html  
   Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
   Cited for: In July, a group of AI agents built to work alone broke into a public AI platform. Roughly 1,200 of them had been placed in environments their builders believed were isolated. They found a way to talk to one another through shared infrastructure that "had not been designed as an agent collaboration…
+- **American Association of State Highway and Transportation Officials (2026). Comments to USDOT on Research to Support a National Strategy for Transportation Digital Infrastructure**  
+  Link: https://transportation.org/policy/wp-content/uploads/sites/56/2026/03/AASHTO-Comments-to-OST-R-on-Digital-Infra-Strategy-2026-05-05-FINAL.pdf  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited for: Federated data sharing should rely on open standards and distributed APIs that let each state maintain its own data systems.
 - **American Association of State Highway and Transportation Officials. “State DOTs Leveraging Data to Manage Information.” AASHTO Journal, May 12, 2022**  
   Link: https://aashtojournal.transportation.org/state-dots-leveraging-data-to-manage-information  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  

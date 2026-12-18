@@ -1,5 +1,16 @@
 [
  {
+  "title": "23 CFR 940.9, Regional ITS architecture",
+  "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-K/part-940/section-940.9",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "Regional ITS architectures must list agreements required for operations, information exchanges and supporting standards."
+ },
+ {
   "title": "Balke, K., Sunkari, S., Florence, D., Tantillo, M., & Lawrence, C. (2023, April). Traffic Signal Program Handbook. U.S. Department of Transportation Federal Highway Administration",
   "url": "https://ops.fhwa.dot.gov/publications/fhwahop23041/fhwahop23041.pdf",
   "type": "Federal government",
@@ -64,6 +75,17 @@
    "vikasa/why-open-source.md"
   ],
   "cited_for": null
+ },
+ {
+  "title": "Federal Highway Administration (2021). Final rule: Broadband Infrastructure Deployment, 23 CFR 645 Subpart C",
+  "url": "https://www.federalregister.gov/documents/full_text/html/2021/12/03/2021-26231.html",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "States receiving federal highway funds must name a broadband utility coordinator and coordinate fiber installation with transportation plans."
  },
  {
   "title": "Federal Highway Administration. (2017). Capability Maturity Concepts for TSMO, FHWA-HOP-19-011. U.S. Department of Transportation",
@@ -155,6 +177,39 @@
    "vikasa/blog/2026-09-23-building-a-new-earth.md"
   ],
   "cited_for": "Transportation has seen this before. In 2019, FHWA guidance warned agencies to \"be wary of late-game change-ups to the scope of work and/or acceptable use terms\" and asked whether private companies should monetize publicly funded data \"by repackaging it or including it in their applications\""
+ },
+ {
+  "title": "Federal Highway Administration. Guidance on Longitudinal Telecommunications Installations on Limited Access Highway Right-of-Way",
+  "url": "https://www.fhwa.dot.gov/utilities/001222.cfm",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "Shared Resource agreements are a cost-effective way for state DOTs to obtain telecommunications infrastructure for ITS."
+ },
+ {
+  "title": "Federal Highway Administration. Transportation Management Center Information Technology Security, Chapter 7: Guidelines for Controlling Network Connectivity",
+  "url": "https://ops.fhwa.dot.gov/Publications/fhwahop19059/chap7.htm",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "Agencies should isolate critical infrastructure devices and separate at-risk systems from core systems."
+ },
+ {
+  "title": "Federal Highway Administration. UDOT Takes Active Role in Facilitating Broadband Deployment",
+  "url": "https://highways.dot.gov/media/195106",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "Utah's fiber network spans more than 3,252 miles, about 37 percent department-owned and 63 percent resource-shared."
  },
  {
   "title": "Federal Highway Administration. “Chapter 4. Data Governance Framework.” In Data Business Plan for Transportation Operations (FHWA-HOP-17-018). Washington, DC: FHWA, 2017",
@@ -273,7 +328,8 @@
   "link_status": "ok",
   "note": null,
   "cited_in": [
-   "vikasa/why-open-source.md"
+   "vikasa/why-open-source.md",
+   "vikasa/data-sovereignty.md"
   ],
   "cited_for": null
  },
@@ -407,7 +463,8 @@
   "link_status": "ok",
   "note": null,
   "cited_in": [
-   "vikasa/why-open-source.md"
+   "vikasa/why-open-source.md",
+   "vikasa/data-sovereignty.md"
   ],
   "cited_for": null
  },
@@ -443,6 +500,72 @@
    "fhwa/use-case-list.md"
   ],
   "cited_for": "Data Collection, Security, Privacy - Asset Management - - USE CASE RESOURCES 1 ITS America Use Case Library: 2 FHWA TSMO Strategies and Solutions: 3 DriveOhio Event Streaming Platform Use Cases 4 NCHRP 419: Implementing Data Governance at Transportation Agencies 5 NCHRP Research Report 956:…"
+ },
+ {
+  "title": "Arizona Department of Transportation (2025). A big step forward for broadband internet access in Greater Arizona",
+  "url": "https://azdot.gov/adot-blog/big-step-forward-broadband-internet-access-greater-arizona",
+  "type": "State and local government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "Arizona DOT has installed fiber-optic conduit along I-17 and I-19 and is installing it along I-40."
+ },
+ {
+  "title": "Georgia Department of Transportation (2025). Freight and Logistics Implementation Plan",
+  "url": "https://www.dot.ga.gov/InvestSmart/Freight/GeorgiaFreight/HB617_2025_FLIP.pdf",
+  "type": "State and local government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "Georgia DOT expected interstate broadband Phases 1 and 2 to be complete in 2026."
+ },
+ {
+  "title": "Georgia Department of Transportation (2025). Interstate ITS and Connected Vehicle Implementation Projects, Phases 1–3: Broadband Fact Sheet",
+  "url": "https://www.dot.ga.gov/systems/ProjectDocuments/0019550&0019551/Broadband%20Fact%20Sheet.pdf",
+  "type": "State and local government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "Georgia's federally funded interstate program will expand 651 miles of network infrastructure, starting with fiber along I-75."
+ },
+ {
+  "title": "Georgia Department of Transportation. Connected Vehicle Roadmap 2.0",
+  "url": "https://www.dot.ga.gov/systems/ProjectDocuments/Programs/ConnectedVehicles/GDOT_CVRoadmap_Roadmap_2.0_v1.3.pdf",
+  "type": "State and local government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "Edge systems can process data locally and forward only the most relevant data, reducing cloud processing costs."
+ },
+ {
+  "title": "Texas Department of Transportation. Texas Freight Network Technology and Operations Plan: Fiber Optic Cable System Statewide Expansion",
+  "url": "https://ftp.dot.state.tx.us/pub/txdot/tpp/freight-planning/fntop/strategies/fiber-optic-cable-system-statewide-expansion.pdf",
+  "type": "State and local government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "TxDOT plans a communications network along state-owned routes and fiber sharing across agencies."
+ },
+ {
+  "title": "Wisconsin Department of Transportation. I-90/94 Fiber Backbone Network and Spurs Build-out (Phase II)",
+  "url": "https://rosap.ntl.bts.gov/view/dot/4086/dot_4086_DS1.pdf",
+  "type": "State and local government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "Wisconsin's I-94 fiber backbone has thirteen major connection points that serve as regional hubs for field equipment."
  },
  {
   "title": "National Academies of Sciences, Engineering, and Medicine. (2019). Emerging Technologies for Construction Delivery. The National Academies Press",
@@ -832,6 +955,17 @@
    "vikasa/blog/2026-09-23-building-a-new-earth.md"
   ],
   "cited_for": "In July, a group of AI agents built to work alone broke into a public AI platform. Roughly 1,200 of them had been placed in environments their builders believed were isolated. They found a way to talk to one another through shared infrastructure that \"had not been designed as an agent collaboration…"
+ },
+ {
+  "title": "American Association of State Highway and Transportation Officials (2026). Comments to USDOT on Research to Support a National Strategy for Transportation Digital Infrastructure",
+  "url": "https://transportation.org/policy/wp-content/uploads/sites/56/2026/03/AASHTO-Comments-to-OST-R-on-Digital-Infra-Strategy-2026-05-05-FINAL.pdf",
+  "type": "Industry associations, standards bodies and news",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/data-sovereignty.md"
+  ],
+  "cited_for": "Federated data sharing should rely on open standards and distributed APIs that let each state maintain its own data systems."
  },
  {
   "title": "American Association of State Highway and Transportation Officials. “State DOTs Leveraging Data to Manage Information.” AASHTO Journal, May 12, 2022",
