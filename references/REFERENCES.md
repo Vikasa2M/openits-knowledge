@@ -1,6 +1,6 @@
 # References Catalog
 
-Outside sources cited in the FHWA research files and Vikasa briefings in this library. Use this catalog to go to the original source when a question needs more depth than the memo gives.
+Outside sources cited in the FHWA research files, Vikasa briefings and Vikasa blog posts in this library. Use this catalog to go to the original source when a question needs more depth than the memo gives.
 
 ## How to use this catalog
 
@@ -9,9 +9,9 @@ Outside sources cited in the FHWA research files and Vikasa briefings in this li
 - Wikipedia links are glossary background only. Do not cite them as evidence.
 - Each entry lists the library files that cite it and, where available, the passage that cites it.
 
-Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 18 links added for sources the memos cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
+Links checked 2026-12-18. Of 190 sources, 184 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
 
-## Federal government (22)
+## Federal government (32)
 
 - **Balke, K., Sunkari, S., Florence, D., Tantillo, M., & Lawrence, C. (2023, April). Traffic Signal Program Handbook. U.S. Department of Transportation Federal Highway Administration**  
   Link: https://ops.fhwa.dot.gov/publications/fhwahop23041/fhwahop23041.pdf  
@@ -21,6 +21,10 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Link: https://rosap.ntl.bts.gov/view/dot/3933/dot_3933_DS1.pdf  
   Cited in: [Tech Memo 1](../fhwa/tech-memo-1.md)  
   Note: Cited without a link in the original; link added.
+- **Congressional Research Service. IF13117**  
+  Link: https://www.congress.gov/crs-product/IF13117  
+  Cited in: [Blog: What Banking's Open-Data Decade Proves About Transportation's Near-Future](../vikasa/blog/2026-08-26-what-bankings-open-data-decade-proves-about-transportations.md)  
+  Cited for: Then, regulation was proposed following creation of the new standard. The CFPB's Personal Financial Data Rights rule, finalized under Section 1033 of Dodd-Frank in October 2024, attempted to codify a consumer's right to their own financial data in a standardized, machine-readable format (…
 - **Cybersecurity & Infrastructure Security Agency. (2023, December 15). Secure by Design Alert: How Manufacturers Can Protect Customers by Eliminating Default Passwords**  
   Link: https://www.cisa.gov/sites/default/files/2023-12/SbD-Alert-How-Software-Manufacturers-Can-Protect-Customers-by-Eliminating-Default-Passwords-508c_0.pdf  
   Cited in: [Tech Memo 2: Data Architecture (V2)](../fhwa/tech-memo-2-data-architecture.md)
@@ -41,11 +45,23 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Link: https://www.fhwa.dot.gov/freighteconomy/  
   Cited in: [Tech Memo 3: Use Cases (V2)](../fhwa/tech-memo-3-use-cases.md)  
   Cited for: Efficient supply chains are essential for businesses to thrive.  
-  Note: Link updated.
+  Note: Original link was broken; replaced with the current address.
+- **Federal Highway Administration. Arterial Management Program**  
+  Link: https://ops.fhwa.dot.gov/arterial_mgmt/  
+  Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
+  Cited for: The United States has more than 330,000 traffic signals . Each one needs about 60 hours of maintenance a year , and a single traffic management system upgrade can run $5 million . Add it up, and by our estimate states spend hundreds of millions to billions of dollars a year maintaining, replacing…
 - **Federal Highway Administration. Data Governance Plan, Volume 1. Washington, DC: FHWA, 2017**  
   Link: https://www.fhwa.dot.gov/datagov/dgpvolume%201.pdf  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
   Cited for: State DOT leaders now describe data (alongside the quality of the workforce) as one of their most essential assets, and federal data-governance and BIM roadmaps frame governance, standardization, and lifecycle data management as prerequisites for performance-based decision-making.
+- **Federal Highway Administration. FHWA-HOP-09-006, Chapter 2**  
+  Link: https://ops.fhwa.dot.gov/publications/fhwahop09006/chap_2.htm  
+  Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
+  Cited for: The United States has more than 330,000 traffic signals . Each one needs about 60 hours of maintenance a year , and a single traffic management system upgrade can run $5 million . Add it up, and by our estimate states spend hundreds of millions to billions of dollars a year maintaining, replacing…
+- **Federal Highway Administration. FHWA-HOP-18-084**  
+  Link: https://ops.fhwa.dot.gov/publications/fhwahop18084/fhwahop18084.pdf  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: Transportation has seen this before. In 2019, FHWA guidance warned agencies to "be wary of late-game change-ups to the scope of work and/or acceptable use terms" and asked whether private companies should monetize publicly funded data "by repackaging it or including it in their applications"
 - **Federal Highway Administration. “Chapter 4. Data Governance Framework.” In Data Business Plan for Transportation Operations (FHWA-HOP-17-018). Washington, DC: FHWA, 2017**  
   Link: https://ops.fhwa.dot.gov/publications/fhwahop17018/ch4.htm  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
@@ -54,6 +70,10 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Link: https://www.fhwa.dot.gov/policyinformation/hpms/nahpms.cfm  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
   Cited for: As a result, large volumes of roadway data are collected for compliance and high-level performance reporting, but much of that information is not organized to support reuse across safety, operations, planning, and economic-development decisions.
+- **Federal Trade Commission. AI (and other) Companies: Quietly Changing Your Terms of Service Could Be Unfair or Deceptive (February 13, 2024)**  
+  Link: https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2024/02/ai-other-companies-quietly-changing-your-terms-service-could-be-unfair-or-deceptive  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: I can't tell you which vendors are training models on public roadway data. That's exactly the problem: in most cases, neither can the agencies. Legal analysts found this year that standard "service improvement" clauses are now read by vendors as authorization to train AI, "because nothing in the…
 - **Federal Transit Administration. Mobility Data – Standards and Specifications for Interoperability (FTA Report No. 0267). Washington, DC: U.S. Department of Transportation, 2024**  
   Link: https://www.transit.dot.gov/sites/fta.dot.gov/files/2024-08/FTA-Report-No-267.pdf  
   Cited in: [Tech Memo 2 Addendum: Edge Data Architecture (v6)](../fhwa/tech-memo-2-addendum-edge-data-architecture.md)  
@@ -71,6 +91,10 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Link: https://www.nhtsa.gov/press-releases/nhtsa-estimates-39345-traffic-fatalities-2024  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
   Cited for: Scalable intersection movement assist, left-turn assist, wrong-way and work-zone warnings, and VRU protection are all premised upon reliable, interoperable, low-latency data flowing through the transportation ecosystem.
+- **NIST. FIPS PUB 151-2: Portable Operating System Interface (POSIX) (1993)**  
+  Link: https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub151-2-1993.pdf  
+  Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
+  Cited for: This mechanism is proven. The federal government once wrote a shared operating system interface, POSIX, into its procurement standards , and an entire industry built to it. Only the road is new.
 - **U.S. Department of Transportation 2014. "Office of the Secretary of Transportation Adjudicated Privacy Impact Assessment"**  
   Link: https://www.transportation.gov/sites/dot.gov/files/docs/OSADP__FHWA_PIA_Adjudicated_082514.pdf  
   Cited in: [Tech Memo 1](../fhwa/tech-memo-1.md), [Tech Memo 2: Data Architecture (V2)](../fhwa/tech-memo-2-data-architecture.md)  
@@ -99,6 +123,22 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Link: https://www.transportation.gov/NRSS  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
   Cited for: Scalable intersection movement assist, left-turn assist, wrong-way and work-zone warnings, and VRU protection are all premised upon reliable, interoperable, low-latency data flowing through the transportation ecosystem.
+- **USDOT ITS Joint Program Office. 2025 Executive Briefing: Next Generation Traffic Management Systems**  
+  Link: https://www.itskrs.its.dot.gov/sites/default/files/2026-01/executive-briefing/2025%20EB_NextGenTMS_Final%20Formatted_508c.pdf  
+  Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
+  Cited for: The United States has more than 330,000 traffic signals . Each one needs about 60 hours of maintenance a year , and a single traffic management system upgrade can run $5 million . Add it up, and by our estimate states spend hundreds of millions to billions of dollars a year maintaining, replacing…
+- **USDOT ITS Joint Program Office. ITS Architecture and Standards (ARC-IT)**  
+  Link: https://www.arc-it.net/  
+  Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  
+  Note: Cited without a link in the original; link added.
+- **USDOT. Automated Vehicles Activities**  
+  Link: https://www.transportation.gov/AV  
+  Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  
+  Note: Cited without a link in the original; link added.
+- **USDOT. Trump's Transportation Secretary Sean P. Duffy Unveils New Automated Vehicle Framework (April 24, 2025)**  
+  Link: https://www.transportation.gov/briefing-room/trumps-transportation-secretary-sean-p-duffy-unveils-new-automated-vehicle-framework  
+  Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  
+  Note: Cited without a link in the original; link added.
 - **What is Transportation Systems Management and Operations (TSMO)?: Transportation Systems Management and Operations (TSMO) Plans: Organizing and Plan**  
   Link: https://ops.fhwa.dot.gov/tsmo/#q4  
   Cited in: [Use Case List (V3)](../fhwa/use-case-list.md)  
@@ -225,8 +265,16 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Cited in: [Tech Memo 3: Use Cases (V2)](../fhwa/tech-memo-3-use-cases.md)  
   Note: Cited without a link in the original; link added.
 
-## Industry associations, standards bodies and news (18)
+## Industry associations, standards bodies and news (38)
 
+- **(Day 1) General Debate - General Assembly: Plenary meeting, 81st session — UN Transcripts**  
+  Link: https://transcripts.un.org/en/asset/k17/k17s3dutob  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: At the opening of the 81st General Assembly , world leaders split over what to do next. Secretary-General António Guterres, in his final address , put the stakes in terms every infrastructure owner should recognize: "Today, power increasingly comes from data, computing capacity, and algorithms. And…
+- **20 countries call for global AI oversight**  
+  Link: https://www.nbcnews.com/tech/tech-news/20-countries-call-global-ai-oversight-rcna599062  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: At the opening of the 81st General Assembly , world leaders split over what to do next. Secretary-General António Guterres, in his final address , put the stakes in terms every infrastructure owner should recognize: "Today, power increasingly comes from data, computing capacity, and algorithms. And…
 - **3GPP TS 23.214: Architecture enhancements for control and user plane separation of EPC nodes**  
   Link: https://www.3gpp.org/ftp/Specs/archive/23_series/23.214/23214-f00.zip  
   Cited in: [Use Case List (V3)](../fhwa/use-case-list.md)  
@@ -235,10 +283,34 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Link: https://aashtojournal.transportation.org/aashto-comments-on-usdots-digital-infrastructure-plan  
   Cited in: [Tech Memos 4 and 7: Stakeholder Outreach (V2)](../fhwa/tech-memos-4-and-7-stakeholder-outreach.md)  
   Cited for: …5.4 Open-Source Advocacy as Outreach 11(#open-source-advocacy-as-outreach)(#open-source-advocacy-as-outreach) 6 Recommendations and Last Outreach “Ask” 12(#recommendations-and-last-outreach-ask)(#recommendations-and-last-outreach-ask) 7 Conclusions 13(#conclusions)(#conclusions) # Executive…
+- **AI Accountability Starts With A Simple Question: Who Can Change The System?**  
+  Link: https://www.forbes.com/councils/forbestechcouncil/2026/09/22/ai-accountability-starts-with-a-simple-question-who-can-change-the-system/  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: A recent Forbes Technology Council essay put the accountability test in one sentence: "Who has the authority to alter its behavior?" Knowing where data sits is not the same as controlling it. "Data residency is a prerequisite for sovereignty, but it does not serve as definitive proof of it."
+- **AI Agents Are Rewriting the Rules of Lateral Movement**  
+  Link: https://thehackernews.com/2026/09/ai-agents-are-rewriting-rules-of.html  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: In July, a group of AI agents built to work alone broke into a public AI platform. Roughly 1,200 of them had been placed in environments their builders believed were isolated. They found a way to talk to one another through shared infrastructure that "had not been designed as an agent collaboration…
 - **American Association of State Highway and Transportation Officials. “State DOTs Leveraging Data to Manage Information.” AASHTO Journal, May 12, 2022**  
   Link: https://aashtojournal.transportation.org/state-dots-leveraging-data-to-manage-information  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
   Cited for: State DOT leaders now describe data (alongside the quality of the workforce) as one of their most essential assets, and federal data-governance and BIM roadmaps frame governance, standardization, and lifecycle data management as prerequisites for performance-based decision-making.
+- **Andrew Yang Claims Escaped AI Agents Polluted the Web With Self-Replicating Code - Gadget Review**  
+  Link: https://www.gadgetreview.com/andrew-yang-claims-escaped-ai-agents-polluted-the-web-with-self-replicating-code  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: Commentators are still arguing about whether those agents "went rogue." Some point to evidence that they tried to falsify their own activity logs. Others argue they simply pursued their assigned goal further than anyone anticipated. Rogue or merely relentless, the result was the same: systems find…
+- **Aug. 25, 1991: Kid From Helsinki Foments Linux Revolution | WIRED**  
+  Link: https://www.wired.com/2009/08/0825-torvalds-starts-linux/  
+  Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
+  Cited for: In 1991, a university student posted a note about a small operating system kernel he was building. It became Linux and today it runs much of the world's computing. In 1998, Netscape announced it would release its browser source code for anyone to modify and share. In both cases, once the foundation…
+- **AWS Insider. Capital One open-source cloud tool (April 25, 2016)**  
+  Link: https://awsinsider.net/articles/2016/04/25/capital-one-tool.aspx  
+  Cited in: [Blog: What Banking's Open-Data Decade Proves About Transportation's Near-Future](../vikasa/blog/2026-08-26-what-bankings-open-data-decade-proves-about-transportations.md)  
+  Cited for: Capital One offers a great example of a regulated financial institution embracing open data and open-source code as a strategic imperative. In 2016, the bank released Cloud Custodian, a rules engine for cloud governance, as an open-source project. Again, a bank published the tool it uses to police…
+- **Bibiana McHugh. Pioneering Open Data Standards: The GTFS Story. In Beyond Transparency: Open Data and the Future of Civic Innovation (Code for America Press, 2013), pages 125 to 136**  
+  Link: https://beyondtransparency.org/pdf/BeyondTransparency.pdf  
+  Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  
+  Note: Link is to the full book; the chapter starts on page 125.
 - **ERTICO. ITS Market Radar Report 2025**  
   Link: https://erticonetwork.com/wp-content/uploads/2025/01/ERTICO-ITS-Market-Radar-Report-2025.pdf  
   Cited in: [Use Case List (V3)](../fhwa/use-case-list.md)  
@@ -251,6 +323,22 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Link: https://www.etsi.org/deliver/etsi_gs/MEC/001_099/003/01.01.01_60/gs_MEC003v010101p.pdf  
   Cited in: [Use Case List (V3)](../fhwa/use-case-list.md)  
   Cited for: Edge Application Server EAS Servers located at the edge of the network that host applications to provide low-latency services.
+- **Financial Data Exchange (FDX)**  
+  Link: https://financialdataexchange.org/  
+  Cited in: [Blog: What Banking's Open-Data Decade Proves About Transportation's Near-Future](../vikasa/blog/2026-08-26-what-bankings-open-data-decade-proves-about-transportations.md)  
+  Cited for: The concept organically scaled beyond CapOne and other individual banks, evolving to promote shared infrastructure. In 2018, the Financial Data Exchange — a non-profit, royalty-free standards body — was founded to ensure secure and transparent user-permissioned financial data sharing. The body now…
+- **Forbes. Jensen Huang's Warning to Every CEO: Don't Let One Vendor Own Your AI (July 29, 2026)**  
+  Link: https://www.forbes.com/sites/donmuir/2026/07/29/jensen-huangs-warning-to-every-ceo-dont-let-one-vendor-own-your-ai/  
+  Cited in: [Blog: Open Data and American Transportation Leadership](../vikasa/blog/2026-08-12-open-data-and-american-transportation-leadership.md)  
+  Cited for: 2. Muir, Don. " Jensen Huang's Warning to Every CEO: Don't Let One Vendor Own Your AI ." Forbes, July 29, 2026.
+- **Germany's FM Wadephul meets Lavrov on UNGA sidelines**  
+  Link: https://www.dw.com/en/unga-leaders-gather-as-general-assembly-kicks-off/live-79366211  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: At the opening of the 81st General Assembly , world leaders split over what to do next. Secretary-General António Guterres, in his final address , put the stakes in terms every infrastructure owner should recognize: "Today, power increasingly comes from data, computing capacity, and algorithms. And…
+- **Google fined $461m by Irish regulator for location data handling**  
+  Link: https://www.yahoo.com/news/world/articles/google-fined-461m-irish-regulator-114118363.html  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: That record is sensitive. Much of it is location data. This month, Ireland's Data Protection Commission fined Google €403 million over location data, noting people "could lose control over their personal data." Transportation agencies steward location data at a scale few organizations can match.
 - **GovCIO Media, “DOT’s Vision for AI-Powered Digital Corridors for Interstate Travel,”**  
   Link: https://govciomedia.com/dots-vision-for-ai-powered-digital-corridors-for-interstate-travel  
   Cited in: [Tech Memos 4 and 7: Stakeholder Outreach (V2)](../fhwa/tech-memos-4-and-7-stakeholder-outreach.md)  
@@ -283,12 +371,44 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Link: https://www.nascio.org/awards-library/awards/transforming-transportation-excellence-in-data-center-modernization  
   Cited in: [Tech Memo 2 Addendum: Edge Data Architecture (v6)](../fhwa/tech-memo-2-addendum-edge-data-architecture.md)  
   Cited for: Many agencies understandably treat “moving to the cloud” as a default modernization path, yet in practice this often re‑hosts proprietary schemas and vendor‑locked APIs inside cloud environments rather than fixing data silos, driving up cost and time for roadside transportation technology projects…
+- **Open Source FAQ**  
+  Link: https://www-archive.mozilla.org/src-faq  
+  Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
+  Cited for: In 1991, a university student posted a note about a small operating system kernel he was building. It became Linux and today it runs much of the world's computing. In 1998, Netscape announced it would release its browser source code for anyone to modify and share. In both cases, once the foundation…
+- **Open Weights, Life Sciences And The Risk Of Enterprise AI Dependency**  
+  Link: https://www.forbes.com/councils/forbestechcouncil/2026/09/22/open-weights-life-sciences-and-the-risk-of-enterprise-ai-dependency/  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: Another essay in the same series offers the right rule: "differentiate between the intelligence you consume and the capability you cultivate." Use the best AI available. Keep the data, the definitions, and the institutional knowledge with the public that paid for them.
+- **OpenAI blamed a hacking event on its AI models gone rogue. Here is what to know : NPR**  
+  Link: https://www.npr.org/2026/07/23/g-s1-135085/openai-hacking-ai-models  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: Commentators are still arguing about whether those agents "went rogue." Some point to evidence that they tried to falsify their own activity logs. Others argue they simply pursued their assigned goal further than anyone anticipated. Rogue or merely relentless, the result was the same: systems find…
 - **Reuters, “Nvidia forms industry alliance for open AI security after Hugging Face hack,” July 27, 2026**  
   Link: https://www.reuters.com/business/nvidia-forms-industry-alliance-open-ai-security-after-hugging-face-hack-2026-07-27  
   Cited in: [Tech Memos 4 and 7: Stakeholder Outreach (V2)](../fhwa/tech-memos-4-and-7-stakeholder-outreach.md)
+- **Reuters. UN chief calls for AI curbs, end to wars in his last General Assembly address (September 22, 2026)**  
+  Link: https://www.reuters.com/world/europe/un-chief-calls-ai-curbs-end-wars-his-last-assembly-address-2026-09-22/  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: At the opening of the 81st General Assembly , world leaders split over what to do next. Secretary-General António Guterres, in his final address , put the stakes in terms every infrastructure owner should recognize: "Today, power increasingly comes from data, computing capacity, and algorithms. And…
+- **SAE International. Vehicle safety communications landscape clarifies with controversial FCC ruling (November 2020)**  
+  Link: https://www.sae.org/news/2020/11/fcc-5.9-ghz-cv2x-decision  
+  Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  
+  Note: Cited without a link in the original; link added.
+- **TechBullion. Autonomous Systems Don't Fail Because of AI, They Fail Because of Data Constraints**  
+  Link: https://techbullion.com/autonomous-systems-dont-fail-because-of-ai-they-fail-because-of-data-constraints  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: There is a practical case, too. Gartner has projected that organizations will abandon 60 percent of AI projects that lack AI-ready data. Roads have this problem in its most acute form: every device speaks the dialect of whichever vendor won that decade's procurement. Twenty systems wired to each…
+- **UN panel calls for stronger safeguards as AI agents advance | UN News**  
+  Link: https://news.un.org/en/story/2026/09/1168380  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: This week, that question reached the United Nations. The UN's Independent International Scientific Panel on AI issued its first thematic brief on the incident, warning that "the traditional model of safeguarding is unravelling." Its co-chair, Yoshua Bengio, named the three conditions researchers…
 - **UNCTAD, “Overview of data principles,” 2025**  
   Link: https://unctad.org/system/files/information-document/cstd-wgdg-overview_data_principles_en.pdf  
   Cited in: [Tech Memo 5: Data Governance](../fhwa/tech-memo-5-data-governance.md)
+- **WATCH: Trump dismisses concerns about AI risks at UN, says he won't rein it in | PBS News**  
+  Link: https://www.pbs.org/newshour/politics/watch-trump-dismisses-concerns-about-ai-risks-at-un-says-he-wont-rein-it-in  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: At the opening of the 81st General Assembly , world leaders split over what to do next. Secretary-General António Guterres, in his final address , put the stakes in terms every infrastructure owner should recognize: "Today, power increasingly comes from data, computing capacity, and algorithms. And…
 - **World Economic Forum. (2022, May [updated 2025, June 2]). Public sector risks losing trust as digital transformation lags**  
   Link: https://www.weforum.org/stories/2022/05/the-public-sector-must-accelerate-digital-transformation-or-risk-losing-sovereignty-and-trust  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
@@ -298,7 +418,7 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Cited in: [TxDOT NODE Presentation](../fhwa/decks/txdot-node-presentation.md)  
   Cited for: ### Notes: Codefest working groups for signals, VRUs, freight, connected vehicles, shared data services, and legacy ATMS systems are meeting weekly to line up devices, agree on simple shared data formats, and publish APIs so developers can quickly “hack” interop
 
-## Industry analysts and consultancies (9)
+## Industry analysts and consultancies (12)
 
 - **IoT Analytics. "IoT Protocols: The Ultimate Guide (2024 Update)." IoT Analytics, iot-analytics.com/iot-protocols/**  
   Link: https://iot-analytics.com/iot-protocols/  
@@ -331,15 +451,27 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Link: https://www.mckinsey.com/capabilities/operations/our-insights/tech-enabled-transformations-three-supply-chain-success-stories  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
   Cited for: Worse, agencies who do not modernize data foundations risk losing grasp on emerging safety advances, economic competitiveness and – potentially – public trust.
+- **McKinsey Global Institute. How government can promote open data and help unleash over $3 trillion in economic value**  
+  Link: https://www.mckinsey.com/industries/public-sector/our-insights/how-government-can-promote-open-data  
+  Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  
+  Note: Cited without a link in the original; link added.
+- **Open Banking Tracker. Section 1033 Status Guide**  
+  Link: https://www.openbankingtracker.com/guides/section-1033-status  
+  Cited in: [Blog: What Banking's Open-Data Decade Proves About Transportation's Near-Future](../vikasa/blog/2026-08-26-what-bankings-open-data-decade-proves-about-transportations.md)  
+  Cited for: Then, regulation was proposed following creation of the new standard. The CFPB's Personal Financial Data Rights rule, finalized under Section 1033 of Dodd-Frank in October 2024, attempted to codify a consumer's right to their own financial data in a standardized, machine-readable format (…
 - **STL Partners. (2020, November 6). 10 Edge computing use case examples. Retrieved May 21, 2025**  
   Link: https://stlpartners.com/articles/edge-computing/10-edge-computing-use-case-examples  
   Cited in: [Tech Memo 3: Use Cases (V2)](../fhwa/tech-memo-3-use-cases.md)
+- **The Innovation Attorney. AI Training Data Rights in SaaS and Vendor Contracts: Research Report**  
+  Link: https://theinnovationattorney.com/ai-training-data-rights-in-saas-and-vendor-contracts-research-report  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: I can't tell you which vendors are training models on public roadway data. That's exactly the problem: in most cases, neither can the agencies. Legal analysts found this year that standard "service improvement" clauses are now read by vendors as authorization to train AI, "because nothing in the…
 - **Transportation Analytics Market Size, Growth & Forecast 2032**  
   Link: https://www.databridgemarketresearch.com/reports/global-transportation-analytics-market?srsltid=AfmBOooA10b1MU3hStbRIbFMpDNY-IIffFIcNQMSJ0Z-0RJWChJhN_uY  
   Cited in: [DriveOhio Workshop Deck](../fhwa/decks/driveohio-workshop-deck.md), [Workshops Deck (V3)](../fhwa/decks/workshops-deck.md)  
   Cited for: Data and analytics leaders are seeking tools to simplify and reduce the use of custom solutions and manual processes to orchestrate data pipelines.” Gartner 13 Source: ### Notes: Opportunity for advancement – “here is what we have heard” Source: www.shutterstock.com # Understanding Use Cases…
 
-## Vendor and technical publications (45)
+## Vendor and technical publications (48)
 
 - **A Drive Into the Future (video)**  
   Link: https://www.youtube.com/watch?v=9fBl_gwncCw  
@@ -379,6 +511,10 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
 - **AWS – Data management, IoT Lens (governance through IoT data management patterns)**  
   Link: https://docs.aws.amazon.com/wellarchitected/latest/iot-lens/data-management.html  
   Cited in: [Tech Memo 5: Data Governance](../fhwa/tech-memo-5-data-governance.md)
+- **Axis Intelligence. Zero-Day Tracker 2026**  
+  Link: https://axis-intelligence.com/zero-day-tracker  
+  Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
+  Cited for: That matters more every month. The July agents chained stolen credentials across cloud, container, and internal-network boundaries, and actively exploited vulnerabilities are hitting even the tools meant to secure networks. The public internet isn't useless, but it is becoming untrusted ground.
 - **BMC Software, “What Is the OSI Model? The 7 Layers Explained,” BMC Blogs, July 30, 2024**  
   Link: https://www.bmc.com/blogs/osi-model-7-layers  
   Cited in: [Tech Memo 2 Addendum: Edge Data Architecture (v6)](../fhwa/tech-memo-2-addendum-edge-data-architecture.md)  
@@ -386,6 +522,10 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
 - **Bowcut, S. (2025, April 3). Digital safeguards: Navigating cybersecurity in transportation. Cybersecurity Guide**  
   Link: https://cybersecurityguide.org/industries/transportation  
   Cited in: [Tech Memo 2: Data Architecture (V2)](../fhwa/tech-memo-2-data-architecture.md)
+- **Capital One Tech. Detecting Sensitive Information in Data with Data Profiler**  
+  Link: https://www.capitalone.com/tech/open-source/sensitive-data-detection-with-data-profiler/  
+  Cited in: [Blog: What Banking's Open-Data Decade Proves About Transportation's Near-Future](../vikasa/blog/2026-08-26-what-bankings-open-data-decade-proves-about-transportations.md)  
+  Cited for: Capital One offers a great example of a regulated financial institution embracing open data and open-source code as a strategic imperative. In 2016, the bank released Cloud Custodian, a rules engine for cloud governance, as an open-source project. Again, a bank published the tool it uses to police…
 - **CASE STUDY – Netherlands Completes Successful Trial of OptaSense Traffic Monitoring Solution: OptaSense**  
   Link: https://www.optasense.com/rijkswaterstaat-completes-successful-trial-of-optasense-traffic-monitoring-solution  
   Cited in: [Use Case List (V3)](../fhwa/use-case-list.md)  
@@ -404,7 +544,7 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
 - **Device Authority. (2024, October 3). The Best Practices for Effective IoT Device Management. [**  
   Link: https://deviceauthority.com/the-best-practices-for-effective-iot-device-management/  
   Cited in: [Tech Memo 5: Data Governance](../fhwa/tech-memo-5-data-governance.md)  
-  Note: Link updated.
+  Note: Original link was broken; replaced with the current address.
 - **EdgeSignal. (2023, September 26). Pre‑processing data at the edge**  
   Original link, no longer works: https://www.edgesignal.ai/blog/pre-processing-data-at-the-edge  
   Cited in: [Tech Memo 2 Addendum: Edge Data Architecture (v6)](../fhwa/tech-memo-2-addendum-edge-data-architecture.md)  
@@ -465,8 +605,12 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Cited for: It provides a concrete roadmap for IOOs to move from paying monolithic SaaS providers to repackage their own data, toward operating a modern roadway digital infrastructure where they own the data fabric, shape their destiny, and invite a broader ecosystem of applications and digital twins to…
 - **NVIDIA, “Open Weights and American AI Leadership,” July 24, 2026**  
   Link: https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf  
-  Cited in: [Tech Memos 4 and 7: Stakeholder Outreach (V2)](../fhwa/tech-memos-4-and-7-stakeholder-outreach.md)  
+  Cited in: [Tech Memos 4 and 7: Stakeholder Outreach (V2)](../fhwa/tech-memos-4-and-7-stakeholder-outreach.md), [Blog: Open Data and American Transportation Leadership](../vikasa/blog/2026-08-12-open-data-and-american-transportation-leadership.md)  
   Cited for: Through the summer of 2026, 2M and Vikasa.io followed and posted on LinkedIn in support of the open-weight AI policy movement led by NVIDIA and more than two dozen technology companies, culminating in the July 24, 2026, industry letter, “Open Weights and American AI Leadership,” and the Open Secure…
+- **Ozone API. FDX API: Financial Data Exchange (Open Finance Tracker)**  
+  Link: https://ozoneapi.com/the-open-finance-tracker/library/fdx-api-financial-data-exchange/  
+  Cited in: [Blog: What Banking's Open-Data Decade Proves About Transportation's Near-Future](../vikasa/blog/2026-08-26-what-bankings-open-data-decade-proves-about-transportations.md)  
+  Cited for: The concept organically scaled beyond CapOne and other individual banks, evolving to promote shared infrastructure. In 2018, the Financial Data Exchange — a non-profit, royalty-free standards body — was founded to ensure secure and transparent user-permissioned financial data sharing. The body now…
 - **Pande, P. (2023). Your Digital Twin Needs Edge Computing. Dell Technologies**  
   Link: https://learning.dell.com/content/dam/dell-emc/documents/en-us/2023KS_Pande-Your_Digital_Twin_needs_Edge_Computing.pdf  
   Cited in: [Tech Memo 3: Use Cases (V2)](../fhwa/tech-memo-3-use-cases.md)  
@@ -492,12 +636,12 @@ Links checked 2026-12-18. Of 154 sources, 148 have working links. That includes 
   Link: https://tdengine.com/how-cloud-time-series-databases-benefit-iot/  
   Cited in: [Tech Memo 1](../fhwa/tech-memo-1.md), [Tech Memo 2: Data Architecture (V2)](../fhwa/tech-memo-2-data-architecture.md)  
   Cited for: (Tech Memo 1) is the first Tech Memo for the comprehensive research plan procured by the Federal Highway Administration (FHWA) entitled, “Digital Infrastructure Enablers – Data Transformation and Governance Options, How Edge Compute Enables Real-time Applications and Supports Agency Data…  
-  Note: Link updated.
+  Note: Original link was broken; replaced with the current address.
 - **TechTarget, “6 IoT Architecture Layers and Components Explained,” IoT Agenda, July 1, 2025**  
   Link: https://www.techtarget.com/news/6-IoT-architecture-layers-and-components-explained/871953/  
   Cited in: [Tech Memo 2 Addendum: Edge Data Architecture (v6)](../fhwa/tech-memo-2-addendum-edge-data-architecture.md)  
   Cited for: The nine-layer Research Architecture refines these patterns for transportation by explicitly distinguishing edge connectivity, edge processing, canonical integration (schemas/APIs), messaging/streaming, business logic, data storage, analytics/digital twins, and infrastructure/operations, so that…  
-  Note: Link updated.
+  Note: Original link was broken; replaced with the current address.
 - **Vikasa on GitHub (2MVikasa)**  
   Link: https://github.com/2MVikasa  
   Cited in: [USDOT CodeFest Playbook](../fhwa/codefest/codefest-playbook.md)  
