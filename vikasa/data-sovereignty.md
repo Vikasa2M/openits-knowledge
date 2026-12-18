@@ -95,5 +95,6 @@ These are Vikasa's suggestions, not legal advice.
 
 ## Related pages
 
+- [One Road Event, Many Sources: Canon, Not Translation](canon-not-translation.md)
 - [Why Open Source Matters for Roadway Data](why-open-source.md)
 - [Physical AI, Built With Us: How AI Can Use Roadway Data](physical-ai.md)

@@ -158,7 +158,7 @@ Links checked 2026-12-18. Of 226 sources, 220 have working links. That includes 
   Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
 - **Regulations.gov docket DOT-OST-2026-5050: comment page for the USDOT data translation tool request for information**  
   Link: https://www.regulations.gov/document/DOT-OST-2026-5050-0001  
-  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md), [One Road Event, Many Sources: Canon, Not Translation](../vikasa/canon-not-translation.md)
 - **Source code Harmonization And Reuse in Information Technology Act (SHARE IT Act), Public Law 118-187 (December 23, 2024)**  
   Link: https://www.congress.gov/118/plaws/publ187/PLAW-118publ187.pdf  
   Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md), [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)
@@ -214,7 +214,7 @@ Links checked 2026-12-18. Of 226 sources, 220 have working links. That includes 
   Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
 - **USDOT Office of the Assistant Secretary for Research and Technology. Transportation Management Systems Data Translation Tool; Request for Information. Federal Register 91 FR 83406 (December 17, 2026)**  
   Link: https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25729.htm  
-  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md), [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md), [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md), [One Road Event, Many Sources: Canon, Not Translation](../vikasa/canon-not-translation.md)
 - **USDOT. Automated Vehicles Activities**  
   Link: https://www.transportation.gov/AV  
   Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  

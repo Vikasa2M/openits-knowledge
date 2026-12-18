@@ -79,6 +79,7 @@ The tech memos and Vikasa blog posts cite more than 200 outside sources, from FH
 | [Why Open Source Matters for Roadway Data](vikasa/why-open-source.md) | - | 2026-12-18 | Vikasa's position on open source, with federal policy, the Apache 2.0 license and its history, and common questions. Draft for review. |
 | [Data Sovereignty: Keeping Roadway Data in State Hands](vikasa/data-sovereignty.md) | - | 2026-12-18 | Vikasa's position on states owning their roadway data, keeping it on their own fiber networks and hubs, and running it on commercially available hardware, with federal precedent and state examples. Draft for review. |
 | [Physical AI, Built With Us: How AI Can Use Roadway Data](vikasa/physical-ai.md) | - | 2026-12-18 | Vikasa's position on physical AI and roadway data: states keep control, people opt in, anyone can build. Covers federal AI policy and practical uses for agencies. Draft for review. |
+| [One Road Event, Many Sources: Canon, Not Translation](vikasa/canon-not-translation.md) | - | 2026-12-18 | Vikasa's response to USDOT's data translation tool request: one shared canon instead of pairwise translation, how systems join through adapters, shared event IDs, and what is built versus next. Draft for review. |
 
 ### Vikasa blog posts
 

@@ -405,7 +405,8 @@
   "link_status": "ok",
   "note": null,
   "cited_in": [
-   "vikasa/why-open-source.md"
+   "vikasa/why-open-source.md",
+   "vikasa/canon-not-translation.md"
   ],
   "cited_for": null
  },
@@ -574,7 +575,8 @@
   "note": null,
   "cited_in": [
    "vikasa/why-open-source.md",
-   "vikasa/data-sovereignty.md"
+   "vikasa/data-sovereignty.md",
+   "vikasa/canon-not-translation.md"
   ],
   "cited_for": null
  },

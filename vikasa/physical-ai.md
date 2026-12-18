@@ -75,6 +75,7 @@ This time, we get asked.
 
 ## Related pages
 
+- [One Road Event, Many Sources: Canon, Not Translation](canon-not-translation.md)
 - [Data Sovereignty: Keeping Roadway Data in State Hands](data-sovereignty.md)
 - [Why Open Source Matters for Roadway Data](why-open-source.md)
 - [We Don't Want to Be Watched. So Why Do We Keep Handing Over the Camera?](blog/2026-10-14-we-dont-want-to-be-watched-so-why-do-we-keep-handing-over-th.md)
