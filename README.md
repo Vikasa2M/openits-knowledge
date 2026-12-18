@@ -12,6 +12,10 @@ Open your AI assistant and paste a question along with this repository's address
 
 For how OpenITS works today, see the model itself at [openits-models](https://github.com/Vikasa2M/openits-models) and [vikasa-infra](https://github.com/Vikasa2M/vikasa-infra). Answering rules for assistants are in [ASSISTANT-INSTRUCTIONS.md](ASSISTANT-INSTRUCTIONS.md).
 
+## Sources behind the research
+
+The tech memos cite more than 150 outside sources, from FHWA and National Academies reports to academic papers and industry publications. The [References Catalog](references/REFERENCES.md) lists each one with a working link, its source type, the files that cite it and the passage it supports. A machine-readable copy is in [references.json](references/references.json).
+
 ## About this material
 
 - The FHWA files are contractor research by 2M Transformation Services, with 360ns on some deliverables. They do not necessarily reflect the official policy of FHWA or USDOT.

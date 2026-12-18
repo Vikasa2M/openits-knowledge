@@ -3,6 +3,7 @@
 > FHWA HRDI-ADC-11 research deliverables and Vikasa briefings on OpenITS, as plain text for AI assistants.
 
 Answering rules: ASSISTANT-INSTRUCTIONS.md
+Outside sources cited by the research: references/REFERENCES.md (machine-readable: references/references.json)
 
 ## Files
 

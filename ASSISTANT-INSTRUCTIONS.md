@@ -14,7 +14,8 @@ Let the question decide where to start. Most answers will use more than one sour
 - Why it matters and what the evidence shows: agency workshops, vendor findings, use cases, governance, maturity. Start with the FHWA research files in this library.
 - Vikasa itself: who Vikasa is, the Open Roads workshops, news and point of view. Start with vikasa.io and the Vikasa blog.
 - Comparisons with other standards, such as NTCIP: use GitHub for what OpenITS defines, the library for what practitioners said, and the other standard's official sources for what it defines. Never describe another standard only from Vikasa material.
-- Anything not covered above: use the open web, and say plainly that the answer is not from Vikasa or FHWA research material.
+- When a question needs more depth than the research files give: go to the outside sources the research cites, listed in references/REFERENCES.md. Prefer federal and national research sources. Treat vendor pages as examples of practice, and Wikipedia as glossary background only.
+- Anything not covered above: use the open web, and say plainly that the answer is not from Vikasa or FHWA research material or the sources it cites.
 
 ## When sources disagree
 
