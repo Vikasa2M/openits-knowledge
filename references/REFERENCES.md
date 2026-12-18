@@ -9,9 +9,9 @@ Outside sources cited in the FHWA research files, Vikasa briefings and Vikasa bl
 - Wikipedia links are glossary background only. Do not cite them as evidence.
 - Each entry lists the library files that cite it and, where available, the passage that cites it.
 
-Links checked 2026-12-18. Of 226 sources, 220 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
+Links checked 2026-12-18. Of 230 sources, 224 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
 
-## Federal government (55)
+## Federal government (56)
 
 - **23 CFR 940.9, Regional ITS architecture**  
   Link: https://www.ecfr.gov/current/title-23/chapter-I/subchapter-K/part-940/section-940.9  
@@ -128,6 +128,10 @@ Links checked 2026-12-18. Of 226 sources, 220 have working links. That includes 
   Link: https://www.transit.dot.gov/sites/fta.dot.gov/files/2024-08/FTA-Report-No-267.pdf  
   Cited in: [Tech Memo 2 Addendum: Edge Data Architecture (v6)](../fhwa/tech-memo-2-addendum-edge-data-architecture.md)  
   Cited for: The 9‑layer architecture is the missing connective tissue that makes that vision real: it shows how raw edge data from signals, sensors, and vehicles become standardized, shareable streams and histories that any authorized application—safety logic at the cabinet, regional traffic management, BIM…
+- **ITS Joint Program Office (n.d.). ITS Architecture and Standards: Reference Architecture**  
+  Link: https://www.its.dot.gov/resources/architecture-and-standards/reference-architecture/  
+  Cited in: [How OpenITS Relates to NTCIP and Other Standards](../vikasa/openits-and-existing-standards.md)  
+  Cited for: ARC-IT provides a common framework for planning, defining and integrating ITS.
 - **Ke, Ruimin, et al. "Digital Twin Technologies Towards Understanding the Interactions between Transportation and Other Civil Infrastructure Systems: Phase 2." C2SMART Center, June 2023**  
   Link: https://rosap.ntl.bts.gov/view/dot/72372/dot_72372_DS1.pdf  
   Cited in: [Tech Memo 2: Data Architecture (V2)](../fhwa/tech-memo-2-data-architecture.md)  
@@ -211,7 +215,8 @@ Links checked 2026-12-18. Of 226 sources, 220 have working links. That includes 
   Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
 - **USDOT ITS Joint Program Office. Work Zone Data Exchange (WZDx) Specification, GitHub repository**  
   Link: https://github.com/usdot-jpo-ode/wzdx  
-  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md), [How OpenITS Relates to NTCIP and Other Standards](../vikasa/openits-and-existing-standards.md)  
+  Cited for: USDOT's open specification for publishing work zone data.
 - **USDOT Office of the Assistant Secretary for Research and Technology. Transportation Management Systems Data Translation Tool; Request for Information. Federal Register 91 FR 83406 (December 17, 2026)**  
   Link: https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25729.htm  
   Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md), [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md), [One Road Event, Many Sources: Canon, Not Translation](../vikasa/canon-not-translation.md)
@@ -376,7 +381,7 @@ Links checked 2026-12-18. Of 226 sources, 220 have working links. That includes 
   Cited in: [Tech Memo 3: Use Cases (V2)](../fhwa/tech-memo-3-use-cases.md)  
   Note: Cited without a link in the original; link added.
 
-## Industry associations, standards bodies and news (45)
+## Industry associations, standards bodies and news (48)
 
 - **(Day 1) General Debate - General Assembly: Plenary meeting, 81st session — UN Transcripts**  
   Link: https://transcripts.un.org/en/asset/k17/k17s3dutob  
@@ -473,6 +478,10 @@ Links checked 2026-12-18. Of 226 sources, 220 have working links. That includes 
   Link: https://govciomedia.com/dots-vision-for-ai-powered-digital-corridors-for-interstate-travel  
   Cited in: [Tech Memos 4 and 7: Stakeholder Outreach (V2)](../fhwa/tech-memos-4-and-7-stakeholder-outreach.md)  
   Cited for: …5.4 Open-Source Advocacy as Outreach 11(#open-source-advocacy-as-outreach)(#open-source-advocacy-as-outreach) 6 Recommendations and Last Outreach “Ask” 12(#recommendations-and-last-outreach-ask)(#recommendations-and-last-outreach-ask) 7 Conclusions 13(#conclusions)(#conclusions) # Executive…
+- **Institute of Transportation Engineers (n.d.). Traffic Management Data Dictionary (TMDD)**  
+  Link: https://www.ite.org/technical-resources/standards/tmdd/  
+  Cited in: [How OpenITS Relates to NTCIP and Other Standards](../vikasa/openits-and-existing-standards.md)  
+  Cited for: Supports center-to-center communications and references NTCIP elements at a higher level of abstraction.
 - **Institute of Transportation Engineers. Advanced Transportation Controller (ATC) Standards**  
   Link: https://www.ite.org/technical-resources/standards/atc-controller/  
   Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
@@ -505,6 +514,10 @@ Links checked 2026-12-18. Of 226 sources, 220 have working links. That includes 
   Link: https://www.nascio.org/awards-library/awards/transforming-transportation-excellence-in-data-center-modernization  
   Cited in: [Tech Memo 2 Addendum: Edge Data Architecture (v6)](../fhwa/tech-memo-2-addendum-edge-data-architecture.md)  
   Cited for: Many agencies understandably treat “moving to the cloud” as a default modernization path, yet in practice this often re‑hosts proprietary schemas and vendor‑locked APIs inside cloud environments rather than fixing data silos, driving up cost and time for roadside transportation technology projects…
+- **NTCIP (n.d.). About NTCIP**  
+  Link: https://www.ntcip.org/about/  
+  Cited in: [How OpenITS Relates to NTCIP and Other Standards](../vikasa/openits-and-existing-standards.md)  
+  Cited for: A family of standards giving the protocols and vocabulary that let traffic control equipment from different manufacturers work together; developed jointly by NEMA, ITE and AASHTO.
 - **Open Source FAQ**  
   Link: https://www-archive.mozilla.org/src-faq  
   Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
@@ -524,6 +537,10 @@ Links checked 2026-12-18. Of 226 sources, 220 have working links. That includes 
   Link: https://www.reuters.com/world/europe/un-chief-calls-ai-curbs-end-wars-his-last-assembly-address-2026-09-22/  
   Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
   Cited for: At the opening of the 81st General Assembly , world leaders split over what to do next. Secretary-General António Guterres, in his final address , put the stakes in terms every infrastructure owner should recognize: "Today, power increasingly comes from data, computing capacity, and algorithms. And…
+- **SAE International (2023). J2735: V2X Communications Message Set Dictionary**  
+  Link: https://www.sae.org/standards/content/j2735_202309/  
+  Cited in: [How OpenITS Relates to NTCIP and Other Standards](../vikasa/openits-and-existing-standards.md)  
+  Cited for: Specifies the message set for vehicle-to-everything applications.
 - **SAE International. Vehicle safety communications landscape clarifies with controversial FCC ruling (November 2020)**  
   Link: https://www.sae.org/news/2020/11/fcc-5.9-ghz-cv2x-decision  
   Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  

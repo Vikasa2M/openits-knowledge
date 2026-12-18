@@ -322,6 +322,17 @@
   "cited_for": "The 9‑layer architecture is the missing connective tissue that makes that vision real: it shows how raw edge data from signals, sensors, and vehicles become standardized, shareable streams and histories that any authorized application—safety logic at the cabinet, regional traffic management, BIM…"
  },
  {
+  "title": "ITS Joint Program Office (n.d.). ITS Architecture and Standards: Reference Architecture",
+  "url": "https://www.its.dot.gov/resources/architecture-and-standards/reference-architecture/",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/openits-and-existing-standards.md"
+  ],
+  "cited_for": "ARC-IT provides a common framework for planning, defining and integrating ITS."
+ },
+ {
   "title": "Ke, Ruimin, et al. \"Digital Twin Technologies Towards Understanding the Interactions between Transportation and Other Civil Infrastructure Systems: Phase 2.\" C2SMART Center, June 2023",
   "url": "https://rosap.ntl.bts.gov/view/dot/72372/dot_72372_DS1.pdf",
   "type": "Federal government",
@@ -563,9 +574,10 @@
   "link_status": "ok",
   "note": null,
   "cited_in": [
-   "vikasa/why-open-source.md"
+   "vikasa/why-open-source.md",
+   "vikasa/openits-and-existing-standards.md"
   ],
-  "cited_for": null
+  "cited_for": "USDOT's open specification for publishing work zone data."
  },
  {
   "title": "USDOT Office of the Assistant Secretary for Research and Technology. Transportation Management Systems Data Translation Tool; Request for Information. Federal Register 91 FR 83406 (December 17, 2026)",
@@ -1281,6 +1293,17 @@
   "cited_for": "…5.4 Open-Source Advocacy as Outreach 11(#open-source-advocacy-as-outreach)(#open-source-advocacy-as-outreach) 6 Recommendations and Last Outreach “Ask” 12(#recommendations-and-last-outreach-ask)(#recommendations-and-last-outreach-ask) 7 Conclusions 13(#conclusions)(#conclusions) # Executive…"
  },
  {
+  "title": "Institute of Transportation Engineers (n.d.). Traffic Management Data Dictionary (TMDD)",
+  "url": "https://www.ite.org/technical-resources/standards/tmdd/",
+  "type": "Industry associations, standards bodies and news",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/openits-and-existing-standards.md"
+  ],
+  "cited_for": "Supports center-to-center communications and references NTCIP elements at a higher level of abstraction."
+ },
+ {
   "title": "Institute of Transportation Engineers. Advanced Transportation Controller (ATC) Standards",
   "url": "https://www.ite.org/technical-resources/standards/atc-controller/",
   "type": "Industry associations, standards bodies and news",
@@ -1373,6 +1396,17 @@
   "cited_for": "Many agencies understandably treat “moving to the cloud” as a default modernization path, yet in practice this often re‑hosts proprietary schemas and vendor‑locked APIs inside cloud environments rather than fixing data silos, driving up cost and time for roadside transportation technology projects…"
  },
  {
+  "title": "NTCIP (n.d.). About NTCIP",
+  "url": "https://www.ntcip.org/about/",
+  "type": "Industry associations, standards bodies and news",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/openits-and-existing-standards.md"
+  ],
+  "cited_for": "A family of standards giving the protocols and vocabulary that let traffic control equipment from different manufacturers work together; developed jointly by NEMA, ITE and AASHTO."
+ },
+ {
   "title": "Open Source FAQ",
   "url": "https://www-archive.mozilla.org/src-faq",
   "type": "Industry associations, standards bodies and news",
@@ -1426,6 +1460,17 @@
    "vikasa/blog/2026-09-23-building-a-new-earth.md"
   ],
   "cited_for": "At the opening of the 81st General Assembly , world leaders split over what to do next. Secretary-General António Guterres, in his final address , put the stakes in terms every infrastructure owner should recognize: \"Today, power increasingly comes from data, computing capacity, and algorithms. And…"
+ },
+ {
+  "title": "SAE International (2023). J2735: V2X Communications Message Set Dictionary",
+  "url": "https://www.sae.org/standards/content/j2735_202309/",
+  "type": "Industry associations, standards bodies and news",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/openits-and-existing-standards.md"
+  ],
+  "cited_for": "Specifies the message set for vehicle-to-everything applications."
  },
  {
   "title": "SAE International. Vehicle safety communications landscape clarifies with controversial FCC ruling (November 2020)",
