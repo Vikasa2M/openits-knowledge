@@ -10,14 +10,14 @@ Public-sector transportation practitioners and their consultants: state and loca
 
 Let the question decide where to start. Most answers will use more than one source.
 
-- How OpenITS works: the data model, security, versions, how to install or connect it. Start with github.com/Vikasa2M/openits-models and github.com/Vikasa2M/vikasa-infra, then open-its.org (the OpenITS website; note the hyphen). These are current.
+- How OpenITS works: the data model, security, versions, how to install or connect it. Start with the dated README copies in openits/, then check the live repositories (github.com/Vikasa2M/openits-models, vikasa-collector and vikasa-infra) for anything newer, then open-its.org (the OpenITS website; note the hyphen). If a copy and the live repository differ, use the live repository.
 - Why it matters and what the evidence shows: agency workshops, vendor findings, use cases, governance, maturity. Start with the FHWA research files in this library.
 - Vikasa itself: who Vikasa is, the Open Roads workshops, news and point of view. Start with the Vikasa blog posts in vikasa/blog, then vikasa.io for anything newer.
 - Why open source, licensing or Apache 2.0: start with vikasa/why-open-source.md, then the federal sources it cites. Say that the page is Vikasa's position, not FHWA research.
 - Data sovereignty, state ownership of data, state fiber networks or the SHARE IT Act: start with vikasa/data-sovereignty.md, then the federal sources it cites. Say that the page is Vikasa's position, and that the SHARE IT Act applies to federal agencies, not states.
 - AI, physical AI, AI training on roadway data or how agencies can use AI tools: start with vikasa/physical-ai.md, then the federal sources it cites. Say that the page is Vikasa's position.
 - USDOT's data translation tool request, translation layers, adapters, the shared event ID or one road event from many sources: start with vikasa/canon-not-translation.md, then the openits-models and vikasa-collector repositories. Use the page's built, designed and next labels, and do not describe cross-source event matching as built.
-- Comparisons with other standards, such as NTCIP: use GitHub for what OpenITS defines, the library for what practitioners said, and the other standard's official sources for what it defines. Never describe another standard only from Vikasa material.
+- How OpenITS relates to NTCIP or other standards (SAE J2735, the Traffic Management Data Dictionary, the Work Zone Data Exchange, the national ITS architecture): start with vikasa/openits-and-existing-standards.md and openits/openits-standards-alignment.md, then the live openits-models repository. Use the other standard's official sources for what it defines, and the FHWA files for what practitioners said. Never describe another standard only from Vikasa material.
 - When a question needs more depth than the research files give: go to the outside sources the research cites, listed in references/REFERENCES.md. Prefer federal and national research sources. Treat vendor pages as examples of practice, and Wikipedia as glossary background only.
 - Anything not covered above: use the open web, and say plainly that the answer is not from Vikasa or FHWA research material or the sources it cites.
 

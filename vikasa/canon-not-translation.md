@@ -79,6 +79,7 @@ The Vikasa collector already includes written instructions that AI coding assist
 
 ## Related pages
 
+- [How OpenITS Relates to NTCIP and Other Standards](openits-and-existing-standards.md)
 - [Data Sovereignty: Keeping Roadway Data in State Hands](data-sovereignty.md)
 - [Why Open Source Matters for Roadway Data](why-open-source.md)
 - [Physical AI, Built With Us: How AI Can Use Roadway Data](physical-ai.md)

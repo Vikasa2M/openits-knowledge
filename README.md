@@ -80,6 +80,18 @@ The tech memos and Vikasa blog posts cite more than 200 outside sources, from FH
 | [Data Sovereignty: Keeping Roadway Data in State Hands](vikasa/data-sovereignty.md) | - | 2026-12-18 | Vikasa's position on states owning their roadway data, keeping it on their own fiber networks and hubs, and running it on commercially available hardware, with federal precedent and state examples. Draft for review. |
 | [Physical AI, Built With Us: How AI Can Use Roadway Data](vikasa/physical-ai.md) | - | 2026-12-18 | Vikasa's position on physical AI and roadway data: states keep control, people opt in, anyone can build. Covers federal AI policy and practical uses for agencies. Draft for review. |
 | [One Road Event, Many Sources: Canon, Not Translation](vikasa/canon-not-translation.md) | - | 2026-12-18 | Vikasa's response to USDOT's data translation tool request: one shared canon instead of pairwise translation, how systems join through adapters, shared event IDs, and what is built versus next. Draft for review. |
+| [How OpenITS Relates to NTCIP and Other Standards](vikasa/openits-and-existing-standards.md) | - | 2026-12-18 | Plain-language answers on how OpenITS fits with NTCIP, SAE J2735, the Traffic Management Data Dictionary, the Work Zone Data Exchange and the national ITS architecture. Draft for review. |
+
+### OpenITS code repository pages
+
+Dated copies of the main pages from the OpenITS and Vikasa code repositories on GitHub, so the library can answer technical questions directly. The live GitHub versions are authoritative.
+
+| File | Source | Copied from | What it covers |
+| --- | --- | --- | --- |
+| [OpenITS Models README](openits/openits-models-readme.md) | [openits-models](https://github.com/Vikasa2M/openits-models) | 2026-11-24 version | What OpenITS defines, how it relates to existing standards, license, status and how to use it. |
+| [OpenITS Standards Alignment](openits/openits-standards-alignment.md) | [openits-models](https://github.com/Vikasa2M/openits-models/blob/main/docs/05-standards-alignment.md) | 2026-11-24 version | Detailed mapping of OpenITS to NTCIP, SAE J2735, the Traffic Management Data Dictionary and the national ITS architecture. |
+| [Vikasa Collector README](openits/vikasa-collector-readme.md) | [vikasa-collector](https://github.com/Vikasa2M/vikasa-collector) | 2026-12-06 version | The open-source collector that reads field devices and publishes OpenITS events. |
+| [Vikasa Infra README](openits/vikasa-infra-readme.md) | [vikasa-infra](https://github.com/Vikasa2M/vikasa-infra) | 2026-07-22 version | How the messaging infrastructure is generated from a topology file. |
 
 ### Vikasa blog posts
 

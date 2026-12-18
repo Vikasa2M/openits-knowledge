@@ -47,3 +47,8 @@ Outside sources cited by the research: references/REFERENCES.md (machine-readabl
 - [Open Data and American Transportation Leadership](vikasa/blog/2026-08-12-open-data-and-american-transportation-leadership.md): Vikasa blog post by Vikasa, 2026-08-12.
 - [The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md): Vikasa blog post by Michelle Maggiore, Founder, Vikasa.io, 2026-08-06.
 - [Open Infrastructure, Open Heart](vikasa/blog/2026-08-05-open-infrastructure-open-heart.md): Vikasa blog post by Vikasa, 2026-08-05.
+- [How OpenITS Relates to NTCIP and Other Standards](vikasa/openits-and-existing-standards.md): Plain-language answers on how OpenITS fits with NTCIP, SAE J2735, the Traffic Management Data Dictionary, the Work Zone Data Exchange and the national ITS architecture.
+- [OpenITS Models README (copy)](openits/openits-models-readme.md): Dated copy of the openits-models README: what OpenITS defines, standards, license and status.
+- [OpenITS Standards Alignment (copy)](openits/openits-standards-alignment.md): Dated copy of the detailed OpenITS standards mapping.
+- [Vikasa Collector README (copy)](openits/vikasa-collector-readme.md): Dated copy of the vikasa-collector README.
+- [Vikasa Infra README (copy)](openits/vikasa-infra-readme.md): Dated copy of the vikasa-infra README.
