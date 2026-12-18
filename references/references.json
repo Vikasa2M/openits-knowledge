@@ -44,6 +44,28 @@
   "cited_for": null
  },
  {
+  "title": "Cybersecurity and Infrastructure Security Agency. Open Source Software Security Roadmap (September 2023)",
+  "url": "https://www.cisa.gov/resources-tools/resources/cisa-open-source-software-security-roadmap",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
+  "title": "Department of Defense Chief Information Officer. Software Development and Open Source Software (memorandum, January 24, 2022)",
+  "url": "https://dodcio.defense.gov/Portals/0/Documents/Library/SoftwareDev-OpenSource.pdf",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
   "title": "Federal Highway Administration. (2017). Capability Maturity Concepts for TSMO, FHWA-HOP-19-011. U.S. Department of Transportation",
   "url": "https://ops.fhwa.dot.gov/publications/fhwahop19011/ch1.htm",
   "type": "Federal government",
@@ -223,6 +245,39 @@
   "cited_for": "This mechanism is proven. The federal government once wrote a shared operating system interface, POSIX, into its procurement standards , and an entire industry built to it. Only the road is new."
  },
  {
+  "title": "Office of Management and Budget. M-16-21, Federal Source Code Policy: Achieving Efficiency, Transparency, and Innovation through Reusable and Open Source Software (August 8, 2016)",
+  "url": "https://whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2016/m_16_21.pdf",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
+  "title": "Regulations.gov docket DOT-OST-2026-5050: comment page for the USDOT data translation tool request for information",
+  "url": "https://www.regulations.gov/document/DOT-OST-2026-5050-0001",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
+  "title": "Source code Harmonization And Reuse in Information Technology Act (SHARE IT Act), Public Law 118-187 (December 23, 2024)",
+  "url": "https://www.congress.gov/118/plaws/publ187/PLAW-118publ187.pdf",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
   "title": "U.S. Department of Transportation 2014. \"Office of the Secretary of Transportation Adjudicated Privacy Impact Assessment\"",
   "url": "https://www.transportation.gov/sites/dot.gov/files/docs/OSADP__FHWA_PIA_Adjudicated_082514.pdf",
   "type": "Federal government",
@@ -320,6 +375,39 @@
   "note": null,
   "cited_in": [
    "vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md"
+  ],
+  "cited_for": null
+ },
+ {
+  "title": "USDOT ITS Joint Program Office. ITS Operational Data Environment, GitHub repository",
+  "url": "https://github.com/usdot-jpo-ode/jpo-ode",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
+  "title": "USDOT ITS Joint Program Office. Work Zone Data Exchange (WZDx) Specification, GitHub repository",
+  "url": "https://github.com/usdot-jpo-ode/wzdx",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
+  "title": "USDOT Office of the Assistant Secretary for Research and Technology. Transportation Management Systems Data Translation Tool; Request for Information. Federal Register 91 FR 83406 (December 17, 2026)",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25729.htm",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
   ],
   "cited_for": null
  },
@@ -768,6 +856,61 @@
   "cited_for": "Commentators are still arguing about whether those agents \"went rogue.\" Some point to evidence that they tried to falsify their own activity logs. Others argue they simply pursued their assigned goal further than anyone anticipated. Rogue or merely relentless, the result was the same: systems find…"
  },
  {
+  "title": "Apache HTTP Server Project. About the Apache HTTP Server Project",
+  "url": "https://httpd.apache.org/ABOUT_APACHE",
+  "type": "Industry associations, standards bodies and news",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
+  "title": "Apache Software Foundation. Apache License, Version 2.0 (January 2004)",
+  "url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "type": "Industry associations, standards bodies and news",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
+  "title": "Apache Software Foundation. Apache-2.0 License History",
+  "url": "https://apache.org/licenses/license-history.html",
+  "type": "Industry associations, standards bodies and news",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
+  "title": "Apache Software Foundation. ASF History",
+  "url": "https://www.apache.org/history/",
+  "type": "Industry associations, standards bodies and news",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
+  "title": "Apache Software Foundation. ASF History Project: Timeline",
+  "url": "https://apache.org/history/timeline.html",
+  "type": "Industry associations, standards bodies and news",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/why-open-source.md"
+  ],
+  "cited_for": null
+ },
+ {
   "title": "Aug. 25, 1991: Kid From Helsinki Foments Linux Revolution | WIRED",
   "url": "https://www.wired.com/2009/08/0825-torvalds-starts-linux/",
   "type": "Industry associations, standards bodies and news",
@@ -796,7 +939,8 @@
   "link_status": "added",
   "note": "Link is to the full book; the chapter starts on page 125.",
   "cited_in": [
-   "vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md"
+   "vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md",
+   "vikasa/why-open-source.md"
   ],
   "cited_for": null
  },
@@ -840,7 +984,8 @@
   "link_status": "ok",
   "note": null,
   "cited_in": [
-   "vikasa/blog/2026-08-26-what-bankings-open-data-decade-proves-about-transportations.md"
+   "vikasa/blog/2026-08-26-what-bankings-open-data-decade-proves-about-transportations.md",
+   "vikasa/why-open-source.md"
   ],
   "cited_for": "The concept organically scaled beyond CapOne and other individual banks, evolving to promote shared infrastructure. In 2018, the Financial Data Exchange — a non-profit, royalty-free standards body — was founded to ensure secure and transparent user-permissioned financial data sharing. The body now…"
  },

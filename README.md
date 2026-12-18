@@ -14,7 +14,7 @@ For how OpenITS works today, see the model itself at [openits-models](https://gi
 
 ## Sources behind the research
 
-The tech memos and Vikasa blog posts cite 190 outside sources, from FHWA and National Academies reports to academic papers and industry publications. The [References Catalog](references/REFERENCES.md) lists each one with a working link, its source type, the files that cite it and the passage it supports. A machine-readable copy is in [references.json](references/references.json).
+The tech memos and Vikasa blog posts cite more than 200 outside sources, from FHWA and National Academies reports to academic papers and industry publications. The [References Catalog](references/REFERENCES.md) lists each one with a working link, its source type, the files that cite it and the passage it supports. A machine-readable copy is in [references.json](references/references.json).
 
 ## About this material
 
@@ -76,6 +76,7 @@ The tech memos and Vikasa blog posts cite 190 outside sources, from FHWA and Nat
 | [Vikasa: The Data Beneath the Road, Executive Briefing](vikasa/executive-briefing.md) | - | - | USDOT executive briefing: why the industry needs an open-source data fabric now. |
 | [Vikasa Business Case](vikasa/business-case.md) | - | 2026-06-27 | AI-written business case for Vikasa, drawn from the research corpus. |
 | [Vikasa Executive Brief](vikasa/executive-brief.md) | - | - | Short executive brief: open, API-first transportation data fabric. |
+| [Why Open Source Matters for Roadway Data](vikasa/why-open-source.md) | - | 2026-12-18 | Vikasa's position on open source, with federal policy, the Apache 2.0 license and its history, and common questions. Draft for review. |
 
 ### Vikasa blog posts
 

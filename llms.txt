@@ -34,6 +34,7 @@ Outside sources cited by the research: references/REFERENCES.md (machine-readabl
 - [Vikasa: The Data Beneath the Road, Executive Briefing](vikasa/executive-briefing.md): USDOT executive briefing: why the industry needs an open-source data fabric now.
 - [Vikasa Business Case](vikasa/business-case.md): AI-written business case for Vikasa, drawn from the research corpus.
 - [Vikasa Executive Brief](vikasa/executive-brief.md): Short executive brief: open, API-first transportation data fabric.
+- [Why Open Source Matters for Roadway Data](vikasa/why-open-source.md): Vikasa's position on open source, federal open-source policy, and the Apache 2.0 license.
 - [The Canonical Is Written](vikasa/blog/2026-11-10-the-canonical-is-written.md): Vikasa blog post by Vikasa, 2026-11-10.
 - [We Don't Want to Be Watched. So Why Do We Keep Handing Over the Camera?](vikasa/blog/2026-10-14-we-dont-want-to-be-watched-so-why-do-we-keep-handing-over-th.md): Vikasa blog post by Lila Caretti, Student Intern, Vikasa.io, 2026-10-14.
 - [Building a New Earth](vikasa/blog/2026-09-23-building-a-new-earth.md): Vikasa blog post by Michelle Maggiore, Founder, Vikasa.io, 2026-09-23.

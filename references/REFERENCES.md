@@ -9,9 +9,9 @@ Outside sources cited in the FHWA research files, Vikasa briefings and Vikasa bl
 - Wikipedia links are glossary background only. Do not cite them as evidence.
 - Each entry lists the library files that cite it and, where available, the passage that cites it.
 
-Links checked 2026-12-18. Of 190 sources, 184 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
+Links checked 2026-12-18. Of 203 sources, 197 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
 
-## Federal government (32)
+## Federal government (40)
 
 - **Balke, K., Sunkari, S., Florence, D., Tantillo, M., & Lawrence, C. (2023, April). Traffic Signal Program Handbook. U.S. Department of Transportation Federal Highway Administration**  
   Link: https://ops.fhwa.dot.gov/publications/fhwahop23041/fhwahop23041.pdf  
@@ -28,6 +28,12 @@ Links checked 2026-12-18. Of 190 sources, 184 have working links. That includes 
 - **Cybersecurity & Infrastructure Security Agency. (2023, December 15). Secure by Design Alert: How Manufacturers Can Protect Customers by Eliminating Default Passwords**  
   Link: https://www.cisa.gov/sites/default/files/2023-12/SbD-Alert-How-Software-Manufacturers-Can-Protect-Customers-by-Eliminating-Default-Passwords-508c_0.pdf  
   Cited in: [Tech Memo 2: Data Architecture (V2)](../fhwa/tech-memo-2-data-architecture.md)
+- **Cybersecurity and Infrastructure Security Agency. Open Source Software Security Roadmap (September 2023)**  
+  Link: https://www.cisa.gov/resources-tools/resources/cisa-open-source-software-security-roadmap  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+- **Department of Defense Chief Information Officer. Software Development and Open Source Software (memorandum, January 24, 2022)**  
+  Link: https://dodcio.defense.gov/Portals/0/Documents/Library/SoftwareDev-OpenSource.pdf  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
 - **Federal Highway Administration. (2017). Capability Maturity Concepts for TSMO, FHWA-HOP-19-011. U.S. Department of Transportation**  
   Link: https://ops.fhwa.dot.gov/publications/fhwahop19011/ch1.htm  
   Cited in: [Tech Memo 5: Data Governance](../fhwa/tech-memo-5-data-governance.md)  
@@ -95,6 +101,15 @@ Links checked 2026-12-18. Of 190 sources, 184 have working links. That includes 
   Link: https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub151-2-1993.pdf  
   Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
   Cited for: This mechanism is proven. The federal government once wrote a shared operating system interface, POSIX, into its procurement standards , and an entire industry built to it. Only the road is new.
+- **Office of Management and Budget. M-16-21, Federal Source Code Policy: Achieving Efficiency, Transparency, and Innovation through Reusable and Open Source Software (August 8, 2016)**  
+  Link: https://whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2016/m_16_21.pdf  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+- **Regulations.gov docket DOT-OST-2026-5050: comment page for the USDOT data translation tool request for information**  
+  Link: https://www.regulations.gov/document/DOT-OST-2026-5050-0001  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+- **Source code Harmonization And Reuse in Information Technology Act (SHARE IT Act), Public Law 118-187 (December 23, 2024)**  
+  Link: https://www.congress.gov/118/plaws/publ187/PLAW-118publ187.pdf  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
 - **U.S. Department of Transportation 2014. "Office of the Secretary of Transportation Adjudicated Privacy Impact Assessment"**  
   Link: https://www.transportation.gov/sites/dot.gov/files/docs/OSADP__FHWA_PIA_Adjudicated_082514.pdf  
   Cited in: [Tech Memo 1](../fhwa/tech-memo-1.md), [Tech Memo 2: Data Architecture (V2)](../fhwa/tech-memo-2-data-architecture.md)  
@@ -131,6 +146,15 @@ Links checked 2026-12-18. Of 190 sources, 184 have working links. That includes 
   Link: https://www.arc-it.net/  
   Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  
   Note: Cited without a link in the original; link added.
+- **USDOT ITS Joint Program Office. ITS Operational Data Environment, GitHub repository**  
+  Link: https://github.com/usdot-jpo-ode/jpo-ode  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+- **USDOT ITS Joint Program Office. Work Zone Data Exchange (WZDx) Specification, GitHub repository**  
+  Link: https://github.com/usdot-jpo-ode/wzdx  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+- **USDOT Office of the Assistant Secretary for Research and Technology. Transportation Management Systems Data Translation Tool; Request for Information. Federal Register 91 FR 83406 (December 17, 2026)**  
+  Link: https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25729.htm  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
 - **USDOT. Automated Vehicles Activities**  
   Link: https://www.transportation.gov/AV  
   Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  
@@ -265,7 +289,7 @@ Links checked 2026-12-18. Of 190 sources, 184 have working links. That includes 
   Cited in: [Tech Memo 3: Use Cases (V2)](../fhwa/tech-memo-3-use-cases.md)  
   Note: Cited without a link in the original; link added.
 
-## Industry associations, standards bodies and news (38)
+## Industry associations, standards bodies and news (43)
 
 - **(Day 1) General Debate - General Assembly: Plenary meeting, 81st session — UN Transcripts**  
   Link: https://transcripts.un.org/en/asset/k17/k17s3dutob  
@@ -299,6 +323,21 @@ Links checked 2026-12-18. Of 190 sources, 184 have working links. That includes 
   Link: https://www.gadgetreview.com/andrew-yang-claims-escaped-ai-agents-polluted-the-web-with-self-replicating-code  
   Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
   Cited for: Commentators are still arguing about whether those agents "went rogue." Some point to evidence that they tried to falsify their own activity logs. Others argue they simply pursued their assigned goal further than anyone anticipated. Rogue or merely relentless, the result was the same: systems find…
+- **Apache HTTP Server Project. About the Apache HTTP Server Project**  
+  Link: https://httpd.apache.org/ABOUT_APACHE  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+- **Apache Software Foundation. Apache License, Version 2.0 (January 2004)**  
+  Link: https://www.apache.org/licenses/LICENSE-2.0  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+- **Apache Software Foundation. Apache-2.0 License History**  
+  Link: https://apache.org/licenses/license-history.html  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+- **Apache Software Foundation. ASF History**  
+  Link: https://www.apache.org/history/  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
+- **Apache Software Foundation. ASF History Project: Timeline**  
+  Link: https://apache.org/history/timeline.html  
+  Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
 - **Aug. 25, 1991: Kid From Helsinki Foments Linux Revolution | WIRED**  
   Link: https://www.wired.com/2009/08/0825-torvalds-starts-linux/  
   Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
@@ -309,7 +348,7 @@ Links checked 2026-12-18. Of 190 sources, 184 have working links. That includes 
   Cited for: Capital One offers a great example of a regulated financial institution embracing open data and open-source code as a strategic imperative. In 2016, the bank released Cloud Custodian, a rules engine for cloud governance, as an open-source project. Again, a bank published the tool it uses to police…
 - **Bibiana McHugh. Pioneering Open Data Standards: The GTFS Story. In Beyond Transparency: Open Data and the Future of Civic Innovation (Code for America Press, 2013), pages 125 to 136**  
   Link: https://beyondtransparency.org/pdf/BeyondTransparency.pdf  
-  Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md)  
+  Cited in: [Blog: The Open Road Ahead: Vikasa.io and the Case for an American Transportation Data Fabric (white paper)](../vikasa/blog/2026-08-06-the-open-road-ahead-white-paper.md), [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)  
   Note: Link is to the full book; the chapter starts on page 125.
 - **ERTICO. ITS Market Radar Report 2025**  
   Link: https://erticonetwork.com/wp-content/uploads/2025/01/ERTICO-ITS-Market-Radar-Report-2025.pdf  
@@ -325,7 +364,7 @@ Links checked 2026-12-18. Of 190 sources, 184 have working links. That includes 
   Cited for: Edge Application Server EAS Servers located at the edge of the network that host applications to provide low-latency services.
 - **Financial Data Exchange (FDX)**  
   Link: https://financialdataexchange.org/  
-  Cited in: [Blog: What Banking's Open-Data Decade Proves About Transportation's Near-Future](../vikasa/blog/2026-08-26-what-bankings-open-data-decade-proves-about-transportations.md)  
+  Cited in: [Blog: What Banking's Open-Data Decade Proves About Transportation's Near-Future](../vikasa/blog/2026-08-26-what-bankings-open-data-decade-proves-about-transportations.md), [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)  
   Cited for: The concept organically scaled beyond CapOne and other individual banks, evolving to promote shared infrastructure. In 2018, the Financial Data Exchange — a non-profit, royalty-free standards body — was founded to ensure secure and transparent user-permissioned financial data sharing. The body now…
 - **Forbes. Jensen Huang's Warning to Every CEO: Don't Let One Vendor Own Your AI (July 29, 2026)**  
   Link: https://www.forbes.com/sites/donmuir/2026/07/29/jensen-huangs-warning-to-every-ceo-dont-let-one-vendor-own-your-ai/  
