@@ -1,0 +1,35 @@
+# OpenITS Knowledge Library
+
+> FHWA HRDI-ADC-11 research deliverables and Vikasa briefings on OpenITS, as plain text for AI assistants.
+
+Answering rules: ASSISTANT-INSTRUCTIONS.md
+
+## Files
+
+- [Tech Memo 1](fhwa/tech-memo-1.md): Project background: why FHWA studied edge computing for roadway digital infrastructure.
+- [Tech Memo 2: Data Architecture (V2)](fhwa/tech-memo-2-data-architecture.md): The edge-to-cloud data architecture for roadway data.
+- [Tech Memo 2 Addendum: Edge Data Architecture (v6)](fhwa/tech-memo-2-addendum-edge-data-architecture.md): Expanded edge data architecture, the most detailed architecture document.
+- [Tech Memo 3: Use Cases (V2)](fhwa/tech-memo-3-use-cases.md): Edge computing use cases and their latency needs.
+- [Tech Memos 4 and 7: Stakeholder Outreach (V2)](fhwa/tech-memos-4-and-7-stakeholder-outreach.md): Combined record of outreach findings and what they mean for the architecture.
+- [Tech Memo 5: Data Governance](fhwa/tech-memo-5-data-governance.md): Data governance strategy and maturity model.
+- [Tech Memo 6: Maturity by Use Case](fhwa/tech-memo-6-maturity-by-use-case.md): Governance roadmap showing use-case maturity in a governed data fabric.
+- [Use Case List (V3)](fhwa/use-case-list.md): Spreadsheet of 63 edge use cases by family, domain and latency, plus research references.
+- [Phase 3 Vendor Interview Findings](fhwa/phase-3-vendor-interview-findings.md): Findings from 30+ vendor and practitioner interviews across the ecosystem.
+- [Workshop Findings: DriveOhio](fhwa/workshops/workshop-findings-driveohio.md): Findings from the DriveOhio and Ohio DOT architecture workshop, April 2025.
+- [Workshop 1: TxDOT](fhwa/workshops/workshop-1-txdot.md): TxDOT workshop, March 2025: priorities for low latency, interoperability and less vendor lock-in.
+- [Workshop 2: Alaska DOT&PF and Caltrans](fhwa/workshops/workshop-2-alaska-caltrans.md): Alaska DOT and Caltrans deep dive on the SOAR project, August 2025.
+- [Workshop 3: Nashville DOT](fhwa/workshops/workshop-3-nashville.md): Nashville DOT workshop with Vanderbilt and Q-Free, August 2025.
+- [Workshop 4: TxDOT](fhwa/workshops/workshop-4-txdot.md): TxDOT workshop, July 2026, on how TxDOT's engagement developed.
+- [USDOT CodeFest Playbook](fhwa/codefest/codefest-playbook.md): Repeatable approach for building an interoperable edge-to-cloud data fabric at a CodeFest.
+- [CodeFest Recommendations](fhwa/codefest/codefest-recommendations.md): Policy recommendations on API-first governance and open technical artifacts.
+- [Edge Research Kickoff Deck](fhwa/decks/kickoff-deck.md): Research kickoff meeting deck.
+- [Edge Architecture Deck (V2)](fhwa/decks/edge-architecture-deck.md): Baseline edge-to-cloud data architecture deck.
+- [Workshops Deck (V3)](fhwa/decks/workshops-deck.md): Small-group workshop deck used with agencies.
+- [DriveOhio Workshop Deck](fhwa/decks/driveohio-workshop-deck.md): Workshop deck used with DriveOhio.
+- [NODE Presentation](fhwa/decks/node-presentation.md): NODE working group talk: why digital infrastructure needs a shared data layer, March 2026.
+- [NODE Presentation Script](fhwa/decks/node-presentation-script.md): Michelle's spoken script for the NODE presentation.
+- [TxDOT NODE Presentation](fhwa/decks/txdot-node-presentation.md): TxDOT version of the NODE talk: the path to interoperability and an open-source data fabric.
+- [DDSG Vikasa OpenITS Briefing: The Data Beneath the Road](vikasa/ddsg-openits-briefing.md): Briefing to the FHWA Digital Delivery Stakeholder Group, July 2026, on Vikasa and OpenITS.
+- [Vikasa: The Data Beneath the Road, Executive Briefing](vikasa/executive-briefing.md): USDOT executive briefing: why the industry needs an open-source data fabric now.
+- [Vikasa Business Case](vikasa/business-case.md): AI-written business case for Vikasa, drawn from the research corpus.
+- [Vikasa Executive Brief](vikasa/executive-brief.md): Short executive brief: open, API-first transportation data fabric.

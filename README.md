@@ -1,0 +1,75 @@
+# OpenITS Knowledge Library
+
+Plain-text versions of the FHWA Digital Infrastructure Enablers research (Topic HRDI-ADC-11, "How Edge Compute Enables Real-time Applications and Supports Agency Data Management") and Vikasa briefings on OpenITS, the open, vendor-neutral data model for roadway systems.
+
+This library is written for AI assistants to read, so practitioners can ask plain questions and get answers grounded in the actual research record.
+
+## Ask a question
+
+Open your AI assistant and paste a question along with this repository's address, for example:
+
+> Using github.com/Vikasa2M/openits-knowledge, what is OpenITS and how does it compare to NTCIP?
+
+For how OpenITS works today, see the model itself at [openits-models](https://github.com/Vikasa2M/openits-models) and [vikasa-infra](https://github.com/Vikasa2M/vikasa-infra). Answering rules for assistants are in [ASSISTANT-INSTRUCTIONS.md](ASSISTANT-INSTRUCTIONS.md).
+
+## About this material
+
+- The FHWA files are contractor research by 2M Transformation Services, with 360ns on some deliverables. They do not necessarily reflect the official policy of FHWA or USDOT.
+- Each file starts with a header naming its title, deliverable number, date and original file.
+- Files were converted automatically from Word, PowerPoint, PDF and Excel originals. Images and contact details were removed. Slide decks keep slide text only.
+- This README and the file summaries were prepared with AI assistance.
+
+## Files
+
+### FHWA tech memos and findings
+
+| File | Deliverable | Date | What it covers |
+| --- | --- | --- | --- |
+| [Tech Memo 1](fhwa/tech-memo-1.md) | D4 | 2025-01-31 | Project background: why FHWA studied edge computing for roadway digital infrastructure. |
+| [Tech Memo 2: Data Architecture (V2)](fhwa/tech-memo-2-data-architecture.md) | D8 | 2025-07-14 | The edge-to-cloud data architecture for roadway data. |
+| [Tech Memo 2 Addendum: Edge Data Architecture (v6)](fhwa/tech-memo-2-addendum-edge-data-architecture.md) | D8 addendum | - | Expanded edge data architecture, the most detailed architecture document. |
+| [Tech Memo 3: Use Cases (V2)](fhwa/tech-memo-3-use-cases.md) | D10 | 2025-07-24 | Edge computing use cases and their latency needs. |
+| [Tech Memos 4 and 7: Stakeholder Outreach (V2)](fhwa/tech-memos-4-and-7-stakeholder-outreach.md) | D16 and D27 | 2026-08-01 | Combined record of outreach findings and what they mean for the architecture. |
+| [Tech Memo 5: Data Governance](fhwa/tech-memo-5-data-governance.md) | D17 | 2026-02-06 | Data governance strategy and maturity model. |
+| [Tech Memo 6: Maturity by Use Case](fhwa/tech-memo-6-maturity-by-use-case.md) | D18 | 2026-02-06 | Governance roadmap showing use-case maturity in a governed data fabric. |
+| [Use Case List (V3)](fhwa/use-case-list.md) | D9 | 2025-04-01 | Spreadsheet of 63 edge use cases by family, domain and latency, plus research references. |
+| [Phase 3 Vendor Interview Findings](fhwa/phase-3-vendor-interview-findings.md) | D25 | 2026-01-11 | Findings from 30+ vendor and practitioner interviews across the ecosystem. |
+
+### FHWA agency workshops
+
+| File | Deliverable | Date | What it covers |
+| --- | --- | --- | --- |
+| [Workshop Findings: DriveOhio](fhwa/workshops/workshop-findings-driveohio.md) | D6 | - | Findings from the DriveOhio and Ohio DOT architecture workshop, April 2025. |
+| [Workshop 1: TxDOT](fhwa/workshops/workshop-1-txdot.md) | D15 | - | TxDOT workshop, March 2025: priorities for low latency, interoperability and less vendor lock-in. |
+| [Workshop 2: Alaska DOT&PF and Caltrans](fhwa/workshops/workshop-2-alaska-caltrans.md) | D15 | - | Alaska DOT and Caltrans deep dive on the SOAR project, August 2025. |
+| [Workshop 3: Nashville DOT](fhwa/workshops/workshop-3-nashville.md) | D15 | 2025-08-21 | Nashville DOT workshop with Vanderbilt and Q-Free, August 2025. |
+| [Workshop 4: TxDOT](fhwa/workshops/workshop-4-txdot.md) | D15 | - | TxDOT workshop, July 2026, on how TxDOT's engagement developed. |
+
+### FHWA CodeFest
+
+| File | Deliverable | Date | What it covers |
+| --- | --- | --- | --- |
+| [USDOT CodeFest Playbook](fhwa/codefest/codefest-playbook.md) | D13 and D26 | 2026-05-31 | Repeatable approach for building an interoperable edge-to-cloud data fabric at a CodeFest. |
+| [CodeFest Recommendations](fhwa/codefest/codefest-recommendations.md) | D26 | 2026-05-31 | Policy recommendations on API-first governance and open technical artifacts. |
+
+### FHWA presentations
+
+| File | Deliverable | Date | What it covers |
+| --- | --- | --- | --- |
+| [Edge Research Kickoff Deck](fhwa/decks/kickoff-deck.md) | D2 | 2025-01-16 | Research kickoff meeting deck. |
+| [Edge Architecture Deck (V2)](fhwa/decks/edge-architecture-deck.md) | D7 | 2025-05-30 | Baseline edge-to-cloud data architecture deck. |
+| [Workshops Deck (V3)](fhwa/decks/workshops-deck.md) | D14 | 2025-03-03 | Small-group workshop deck used with agencies. |
+| [DriveOhio Workshop Deck](fhwa/decks/driveohio-workshop-deck.md) | D15 | 2025-04-29 | Workshop deck used with DriveOhio. |
+| [NODE Presentation](fhwa/decks/node-presentation.md) | - | 2026-03-12 | NODE working group talk: why digital infrastructure needs a shared data layer, March 2026. |
+| [NODE Presentation Script](fhwa/decks/node-presentation-script.md) | - | 2026-03-12 | Michelle's spoken script for the NODE presentation. |
+| [TxDOT NODE Presentation](fhwa/decks/txdot-node-presentation.md) | - | 2026-05-07 | TxDOT version of the NODE talk: the path to interoperability and an open-source data fabric. |
+
+### Vikasa materials
+
+| File | Deliverable | Date | What it covers |
+| --- | --- | --- | --- |
+| [DDSG Vikasa OpenITS Briefing: The Data Beneath the Road](vikasa/ddsg-openits-briefing.md) | - | - | Briefing to the FHWA Digital Delivery Stakeholder Group, July 2026, on Vikasa and OpenITS. |
+| [Vikasa: The Data Beneath the Road, Executive Briefing](vikasa/executive-briefing.md) | - | - | USDOT executive briefing: why the industry needs an open-source data fabric now. |
+| [Vikasa Business Case](vikasa/business-case.md) | - | 2026-06-27 | AI-written business case for Vikasa, drawn from the research corpus. |
+| [Vikasa Executive Brief](vikasa/executive-brief.md) | - | - | Short executive brief: open, API-first transportation data fabric. |
+
