@@ -64,6 +64,10 @@ No federal law requires state transportation departments to keep their data on t
 - **Regional ITS architectures (since 2001).** Federal rules already require each region that uses federal funds for intelligent transportation systems to have a regional architecture. It must list "any agreements (existing or new) required for operations," the information exchanges between systems, and the standards that support interoperability ([23 CFR 940.9](https://www.ecfr.gov/current/title-23/chapter-I/subchapter-K/part-940/section-940.9)). States already write down who shares what with whom. Sovereignty asks them to make sure they own those exchanges, too.
 - **USDOT's December 2026 request.** USDOT's request for information on an open-source data translation tool asks how solutions address "data ownership to ensure unencumbered federal and state use of translation artifacts and codebases" ([USDOT request for information, Federal Register, December 17, 2026](https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25729.htm)). State use is named alongside federal use.
 
+## Sovereignty and AI
+
+The agency that owns the roadway data decides who can train AI on it, and on what terms. Contracts should say whether a vendor may use agency data to train its own models. See [Physical AI, Built With Us](physical-ai.md).
+
 ## How OpenITS fits
 
 OpenITS is the shared language. Its data models are public under the Apache 2.0 license at [openits-models on GitHub](https://github.com/Vikasa2M/openits-models). A state can run OpenITS-based software on its own network and keep its own data. It can share only what it chooses, in a form other states and vendors already understand.
@@ -92,3 +96,4 @@ These are Vikasa's suggestions, not legal advice.
 ## Related pages
 
 - [Why Open Source Matters for Roadway Data](why-open-source.md)
+- [Physical AI, Built With Us: How AI Can Use Roadway Data](physical-ai.md)

@@ -100,3 +100,4 @@ Those take policy, budget and contracts. Vikasa's [Open Roads workshops](https:/
 ## Related pages
 
 - [Data Sovereignty: Keeping Roadway Data in State Hands](data-sovereignty.md)
+- [Physical AI, Built With Us: How AI Can Use Roadway Data](physical-ai.md)

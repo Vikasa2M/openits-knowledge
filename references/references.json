@@ -121,6 +121,17 @@
   "cited_for": "With the proliferation of smartphones, agencies can use probe, navigation app and connected car data."
  },
  {
+  "title": "Federal Highway Administration (2026). Artificial Intelligence Deployment Center of Excellence (FHWA-HRT-26-059)",
+  "url": "https://highways.dot.gov/media/214256",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/physical-ai.md"
+  ],
+  "cited_for": "FHWA's AI center may offer trusted models and datasets, reference implementations and procurement resources."
+ },
+ {
   "title": "Federal Highway Administration. (2017). Capability Maturity Concepts for TSMO, FHWA-HOP-19-011. U.S. Department of Transportation",
   "url": "https://ops.fhwa.dot.gov/publications/fhwahop19011/ch1.htm",
   "type": "Federal government",
@@ -278,6 +289,17 @@
   "cited_for": "As a result, large volumes of roadway data are collected for compliance and high-level performance reporting, but much of that information is not organized to support reuse across safety, operations, planning, and economic-development decisions."
  },
  {
+  "title": "Federal Trade Commission (2024). FTC Staff Report Finds Large Social Media and Video Streaming Companies Have Engaged in Vast Surveillance of Users",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-staff-report-finds-large-social-media-video-streaming-companies-have-engaged-vast-surveillance",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/physical-ai.md"
+  ],
+  "cited_for": "Companies fed users' personal information into AI and other automated systems, with little or no way to opt out."
+ },
+ {
   "title": "Federal Trade Commission. AI (and other) Companies: Quietly Changing Your Terms of Service Could Be Unfair or Deceptive (February 13, 2024)",
   "url": "https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2024/02/ai-other-companies-quietly-changing-your-terms-service-could-be-unfair-or-deceptive",
   "type": "Federal government",
@@ -333,6 +355,17 @@
   "cited_for": "Scalable intersection movement assist, left-turn assist, wrong-way and work-zone warnings, and VRU protection are all premised upon reliable, interoperable, low-latency data flowing through the transportation ecosystem."
  },
  {
+  "title": "National Institute of Standards and Technology (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+  "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/physical-ai.md"
+  ],
+  "cited_for": "A voluntary framework to help organizations manage AI risks."
+ },
+ {
   "title": "NIST. FIPS PUB 151-2: Portable Operating System Interface (POSIX) (1993)",
   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub151-2-1993.pdf",
   "type": "Federal government",
@@ -342,6 +375,17 @@
    "vikasa/blog/2026-11-10-the-canonical-is-written.md"
   ],
   "cited_for": "This mechanism is proven. The federal government once wrote a shared operating system interface, POSIX, into its procurement standards , and an entire industry built to it. Only the road is new."
+ },
+ {
+  "title": "Office of Management and Budget (2025). M-25-21: Accelerating Federal Use of AI through Innovation, Governance, and Public Trust",
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/physical-ai.md"
+  ],
+  "cited_for": "Agencies should adopt mission-enabling AI while keeping strong safeguards for civil rights, civil liberties and privacy."
  },
  {
   "title": "Office of Management and Budget. M-16-21, Federal Source Code Policy: Achieving Efficiency, Transparency, and Innovation through Reusable and Open Source Software (August 8, 2016)",
@@ -376,6 +420,28 @@
    "vikasa/data-sovereignty.md"
   ],
   "cited_for": null
+ },
+ {
+  "title": "The White House (2025). America's AI Action Plan",
+  "url": "https://whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/physical-ai.md"
+  ],
+  "cited_for": "High-quality data is a national strategic asset; open models help governments with sensitive data they cannot send to closed model vendors."
+ },
+ {
+  "title": "U.S. Department of Transportation (2025). DOT Compliance Plan for OMB Memorandum M-25-21",
+  "url": "https://www.transportation.gov/media/991",
+  "type": "Federal government",
+  "link_status": "ok",
+  "note": null,
+  "cited_in": [
+   "vikasa/physical-ai.md"
+  ],
+  "cited_for": "USDOT proposes a share-by-default culture with a central source code repository and curated AI-ready datasets."
  },
  {
   "title": "U.S. Department of Transportation 2014. \"Office of the Secretary of Transportation Adjudicated Privacy Impact Assessment\"",
@@ -1007,7 +1073,8 @@
   "link_status": "ok",
   "note": null,
   "cited_in": [
-   "vikasa/data-sovereignty.md"
+   "vikasa/data-sovereignty.md",
+   "vikasa/physical-ai.md"
   ],
   "cited_for": "Federated data sharing should rely on open standards and distributed APIs that let each state maintain its own data systems."
  },

@@ -9,9 +9,9 @@ Outside sources cited in the FHWA research files, Vikasa briefings and Vikasa bl
 - Wikipedia links are glossary background only. Do not cite them as evidence.
 - Each entry lists the library files that cite it and, where available, the passage that cites it.
 
-Links checked 2026-12-18. Of 220 sources, 214 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
+Links checked 2026-12-18. Of 226 sources, 220 have working links. That includes 24 links added for sources cited without one and 4 broken links replaced. 2 pages are no longer available and 4 sources were never online.
 
-## Federal government (49)
+## Federal government (55)
 
 - **23 CFR 940.9, Regional ITS architecture**  
   Link: https://www.ecfr.gov/current/title-23/chapter-I/subchapter-K/part-940/section-940.9  
@@ -54,6 +54,10 @@ Links checked 2026-12-18. Of 220 sources, 214 have working links. That includes 
   Link: https://www.fhwa.dot.gov/innovation/innovator/issue96/page_02.html  
   Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
   Cited for: With the proliferation of smartphones, agencies can use probe, navigation app and connected car data.
+- **Federal Highway Administration (2026). Artificial Intelligence Deployment Center of Excellence (FHWA-HRT-26-059)**  
+  Link: https://highways.dot.gov/media/214256  
+  Cited in: [Physical AI, Built With Us: How AI Can Use Roadway Data](../vikasa/physical-ai.md)  
+  Cited for: FHWA's AI center may offer trusted models and datasets, reference implementations and procurement resources.
 - **Federal Highway Administration. (2017). Capability Maturity Concepts for TSMO, FHWA-HOP-19-011. U.S. Department of Transportation**  
   Link: https://ops.fhwa.dot.gov/publications/fhwahop19011/ch1.htm  
   Cited in: [Tech Memo 5: Data Governance](../fhwa/tech-memo-5-data-governance.md)  
@@ -112,6 +116,10 @@ Links checked 2026-12-18. Of 220 sources, 214 have working links. That includes 
   Link: https://www.fhwa.dot.gov/policyinformation/hpms/nahpms.cfm  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
   Cited for: As a result, large volumes of roadway data are collected for compliance and high-level performance reporting, but much of that information is not organized to support reuse across safety, operations, planning, and economic-development decisions.
+- **Federal Trade Commission (2024). FTC Staff Report Finds Large Social Media and Video Streaming Companies Have Engaged in Vast Surveillance of Users**  
+  Link: https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-staff-report-finds-large-social-media-video-streaming-companies-have-engaged-vast-surveillance  
+  Cited in: [Physical AI, Built With Us: How AI Can Use Roadway Data](../vikasa/physical-ai.md)  
+  Cited for: Companies fed users' personal information into AI and other automated systems, with little or no way to opt out.
 - **Federal Trade Commission. AI (and other) Companies: Quietly Changing Your Terms of Service Could Be Unfair or Deceptive (February 13, 2024)**  
   Link: https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2024/02/ai-other-companies-quietly-changing-your-terms-service-could-be-unfair-or-deceptive  
   Cited in: [Blog: Building a New Earth](../vikasa/blog/2026-09-23-building-a-new-earth.md)  
@@ -133,10 +141,18 @@ Links checked 2026-12-18. Of 220 sources, 214 have working links. That includes 
   Link: https://www.nhtsa.gov/press-releases/nhtsa-estimates-39345-traffic-fatalities-2024  
   Cited in: [Tech Memo 6: Maturity by Use Case](../fhwa/tech-memo-6-maturity-by-use-case.md)  
   Cited for: Scalable intersection movement assist, left-turn assist, wrong-way and work-zone warnings, and VRU protection are all premised upon reliable, interoperable, low-latency data flowing through the transportation ecosystem.
+- **National Institute of Standards and Technology (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0)**  
+  Link: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10  
+  Cited in: [Physical AI, Built With Us: How AI Can Use Roadway Data](../vikasa/physical-ai.md)  
+  Cited for: A voluntary framework to help organizations manage AI risks.
 - **NIST. FIPS PUB 151-2: Portable Operating System Interface (POSIX) (1993)**  
   Link: https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub151-2-1993.pdf  
   Cited in: [Blog: The Canonical Is Written](../vikasa/blog/2026-11-10-the-canonical-is-written.md)  
   Cited for: This mechanism is proven. The federal government once wrote a shared operating system interface, POSIX, into its procurement standards , and an entire industry built to it. Only the road is new.
+- **Office of Management and Budget (2025). M-25-21: Accelerating Federal Use of AI through Innovation, Governance, and Public Trust**  
+  Link: https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf  
+  Cited in: [Physical AI, Built With Us: How AI Can Use Roadway Data](../vikasa/physical-ai.md)  
+  Cited for: Agencies should adopt mission-enabling AI while keeping strong safeguards for civil rights, civil liberties and privacy.
 - **Office of Management and Budget. M-16-21, Federal Source Code Policy: Achieving Efficiency, Transparency, and Innovation through Reusable and Open Source Software (August 8, 2016)**  
   Link: https://whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2016/m_16_21.pdf  
   Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md)
@@ -146,6 +162,14 @@ Links checked 2026-12-18. Of 220 sources, 214 have working links. That includes 
 - **Source code Harmonization And Reuse in Information Technology Act (SHARE IT Act), Public Law 118-187 (December 23, 2024)**  
   Link: https://www.congress.gov/118/plaws/publ187/PLAW-118publ187.pdf  
   Cited in: [Why Open Source Matters for Roadway Data](../vikasa/why-open-source.md), [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)
+- **The White House (2025). America's AI Action Plan**  
+  Link: https://whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf  
+  Cited in: [Physical AI, Built With Us: How AI Can Use Roadway Data](../vikasa/physical-ai.md)  
+  Cited for: High-quality data is a national strategic asset; open models help governments with sensitive data they cannot send to closed model vendors.
+- **U.S. Department of Transportation (2025). DOT Compliance Plan for OMB Memorandum M-25-21**  
+  Link: https://www.transportation.gov/media/991  
+  Cited in: [Physical AI, Built With Us: How AI Can Use Roadway Data](../vikasa/physical-ai.md)  
+  Cited for: USDOT proposes a share-by-default culture with a central source code repository and curated AI-ready datasets.
 - **U.S. Department of Transportation 2014. "Office of the Secretary of Transportation Adjudicated Privacy Impact Assessment"**  
   Link: https://www.transportation.gov/sites/dot.gov/files/docs/OSADP__FHWA_PIA_Adjudicated_082514.pdf  
   Cited in: [Tech Memo 1](../fhwa/tech-memo-1.md), [Tech Memo 2: Data Architecture (V2)](../fhwa/tech-memo-2-data-architecture.md)  
@@ -380,7 +404,7 @@ Links checked 2026-12-18. Of 220 sources, 214 have working links. That includes 
   Cited for: In July, a group of AI agents built to work alone broke into a public AI platform. Roughly 1,200 of them had been placed in environments their builders believed were isolated. They found a way to talk to one another through shared infrastructure that "had not been designed as an agent collaboration…
 - **American Association of State Highway and Transportation Officials (2026). Comments to USDOT on Research to Support a National Strategy for Transportation Digital Infrastructure**  
   Link: https://transportation.org/policy/wp-content/uploads/sites/56/2026/03/AASHTO-Comments-to-OST-R-on-Digital-Infra-Strategy-2026-05-05-FINAL.pdf  
-  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md)  
+  Cited in: [Data Sovereignty: Keeping Roadway Data in State Hands](../vikasa/data-sovereignty.md), [Physical AI, Built With Us: How AI Can Use Roadway Data](../vikasa/physical-ai.md)  
   Cited for: Federated data sharing should rely on open standards and distributed APIs that let each state maintain its own data systems.
 - **American Association of State Highway and Transportation Officials. “State DOTs Leveraging Data to Manage Information.” AASHTO Journal, May 12, 2022**  
   Link: https://aashtojournal.transportation.org/state-dots-leveraging-data-to-manage-information  
